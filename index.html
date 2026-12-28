@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>度间 GRAD HOTEL · 以度为尺，居于光影</title>
+<meta name="description" content="度间 GRAD HOTEL —— 智现代精品酒店。建筑尺度克制，无感智能退居幕后。杭州 · 西溪。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231A1B1D'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='3'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Cpath d='M23 14v36M41 14v36'/%3E%3C/g%3E%3Cpath d='M23 36.5h18' stroke='%23C2B29C' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --limestone:#F4F2ED; --graphite:#1A1B1D; --bronze:#9A846A; --bronze-l:#C2B29C;
+  --mineral:#5A665E; --muted:#71717A; --line:#E5E5E5; --white:#FFFFFF; --night:#141517; --line-d:#2E3035;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",serif;
+  --sans:"Inter","Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --content-max:1200px;
+  --gutter:clamp(88px,9.5vw,176px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html[lang="en"] header nav{gap:32px;letter-spacing:.1em;font-size:13px}
+body{font-family:var(--sans);color:var(--graphite);background:var(--white);line-height:1.55;font-size:15px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+section[id]{scroll-margin-top:84px}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:100%;max-width:calc(var(--content-max) + var(--gutter) * 2);margin:0 auto;padding-inline:var(--gutter)}
+.serif{font-family:var(--serif)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze);font-weight:500}
+/* fallback when image missing: limestone wall with louvre light stripes */
+.ph{background:
+  repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 46px,rgba(255,248,236,.55) 46px 70px),
+  linear-gradient(160deg,#e4ddd0 0%,#cdbfa9 55%,#a8977f 100%)}
+
+/* ---------- Logo ---------- */
+.emblem{width:28px;height:28px;flex:none}
+.logo{display:flex;align-items:center;gap:14px}
+.logo .bar{width:1px;height:22px;background:var(--bronze)}
+.logo .cn{font-family:var(--serif);font-size:20px;letter-spacing:.12em;font-weight:500}
+.logo .en{font-size:12px;letter-spacing:.32em;font-weight:500}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;padding:0 28px;font-size:14px;letter-spacing:.08em;border-radius:0;transition:.3s}
+.btn-dark{background:var(--graphite);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-bronze{background:var(--bronze);color:#fff}
+.btn-bronze:hover{background:#8a7459}
+.btn-line{border:1px solid currentColor}
+.btn-line:hover{background:var(--graphite);color:#fff;border-color:var(--graphite)}
+.link-arrow{font-size:13px;letter-spacing:.12em;border-bottom:1px solid var(--graphite);padding-bottom:4px;display:inline-flex;gap:10px;transition:.3s}
+.link-arrow:hover{color:var(--bronze);border-color:var(--bronze)}
+
+/* ---------- Header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,border-color .4s,color .4s;color:#fff;border-bottom:1px solid rgba(255,255,255,.14)}
+header .wrap{height:84px;display:flex;align-items:center;justify-content:space-between}
+header nav{display:flex;gap:44px;font-size:14px;letter-spacing:.16em}
+header nav a{position:relative;padding:6px 0}
+header nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:currentColor;transition:.3s}
+header nav a:hover::after{width:100%}
+.h-right{display:flex;align-items:center;gap:28px;font-size:12px;letter-spacing:.14em}
+.lang span{opacity:.5;cursor:pointer}.lang span.on{opacity:1}
+header .btn{height:40px;padding:0 26px;border:1px solid rgba(255,255,255,.8)}
+header .btn:hover{background:#fff;color:var(--graphite)}
+header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);color:var(--graphite);border-color:var(--line)}
+header.solid .btn{border-color:var(--graphite)}
+header.solid .btn:hover{background:var(--graphite);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;height:100vh;min-height:680px;max-height:980px;display:flex;flex-direction:column;justify-content:flex-end;padding:124px 0 52px;gap:44px;color:#fff;overflow:hidden;background:#2a2b2e}
+.hero .bg{position:absolute;inset:0;transform:scale(1.06);animation:heroZoom 14s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,23,.45) 0%,rgba(20,21,23,.05) 30%,rgba(20,21,23,.12) 55%,rgba(20,21,23,.72) 100%)}
+.hero-content{position:relative;z-index:2}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.hero-copy{min-width:0}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,4.2vw,60px);letter-spacing:.06em;line-height:1.25;margin:18px 0 14px;opacity:0;animation:rise 1.2s .3s forwards}
+.hero .eyebrow{color:var(--bronze-l);opacity:0;animation:rise 1s .1s forwards}
+.hero .sub{font-size:15px;letter-spacing:.08em;color:rgba(255,255,255,.8);opacity:0;animation:rise 1s .6s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-meta{flex:none;text-align:right;font-size:12px;letter-spacing:.2em;color:rgba(255,255,255,.72);line-height:2;padding-bottom:6px;white-space:nowrap}
+
+/* booking bar */
+.booking{position:relative;z-index:3}
+.booking form{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.1fr auto;background:#fff;color:var(--graphite);min-height:76px;align-items:stretch}
+.bk-field{position:relative;min-width:0;padding:14px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;cursor:pointer}
+.bk-field label{font-size:11px;letter-spacing:.18em;color:var(--bronze);text-transform:uppercase;margin-bottom:4px;cursor:pointer;white-space:nowrap}
+.bk-field .val{font-size:14px;display:flex;align-items:center;gap:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-field select,.bk-field input{font:inherit;font-size:14px;border:0;outline:0;background:transparent;color:var(--graphite);width:100%;min-width:0;cursor:pointer;appearance:none}
+.bk-field input[type=date]{font-family:var(--sans)}
+.booking .btn{height:auto;padding:0 40px;font-size:14px;white-space:nowrap}
+.bk-pop{position:absolute;bottom:calc(100% + 8px);left:0;background:#fff;min-width:100%;padding:20px 24px;box-shadow:0 20px 40px rgba(0,0,0,.12);display:none;cursor:default}
+.bk-field.open .bk-pop{display:block}
+.stepper{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;gap:28px}
+.stepper:last-child{border:0}
+.stepper .ctrl{display:flex;align-items:center;gap:14px}
+.stepper button{width:28px;height:28px;border:1px solid var(--line);line-height:1}
+.stepper button:hover{border-color:var(--graphite)}
+
+/* ---------- Sections ---------- */
+section{position:relative}
+.sec{padding:clamp(104px,9vw,144px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:64px;gap:40px}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,3.2vw,44px);letter-spacing:.04em;line-height:1.3;margin-top:16px}
+.sec-head p{max-width:420px;color:var(--muted);font-size:15px}
+.rule{height:1px;background:var(--line)}
+
+/* essence */
+.essence{display:grid;grid-template-columns:5fr 7fr;gap:clamp(44px,5vw,84px);align-items:center}
+.essence .img{height:560px;overflow:hidden}
+.essence h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,3.6vw,50px);line-height:1.35;letter-spacing:.06em;margin:22px 0 14px}
+.essence .tag{font-size:13px;letter-spacing:.3em;color:var(--bronze)}
+.essence .lead{margin:40px 0 56px;color:#4a4b4f;font-size:16px;line-height:2;max-width:560px}
+.triad{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--graphite)}
+.triad div{padding:28px 24px 0 0}
+.triad h4{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:.2em;margin-bottom:10px}
+.triad p{font-size:13px;color:var(--muted);line-height:1.8}
+.triad .n{font-size:11px;letter-spacing:.2em;color:var(--bronze);display:block;margin-bottom:14px}
+
+/* full-bleed quote */
+.quote-band{height:560px;position:relative;color:#fff;overflow:hidden;background:#2a2b2e}
+.quote-band img{position:absolute;inset:0}
+.quote-band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,23,.72),rgba(20,21,23,.15) 65%)}
+.quote-band .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:90px}
+.quote-band h3{font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.2vw,46px);letter-spacing:.06em;margin-top:16px}
+.quote-band .eyebrow{color:var(--bronze-l)}
+
+/* spaces */
+.spaces{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.space-card{position:relative;overflow:hidden;cursor:pointer}
+.space-card .img{overflow:hidden;height:100%}
+.space-card img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.space-card:hover img{transform:scale(1.05)}
+.space-card .cap{position:absolute;left:0;right:0;bottom:0;padding:32px;color:#fff;background:linear-gradient(0deg,rgba(20,21,23,.72),transparent)}
+.space-card .cap .eyebrow{color:var(--bronze-l);font-size:11px}
+.space-card .cap h3{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:.08em;margin:8px 0 6px}
+.space-card .cap p{font-size:13px;color:rgba(255,255,255,.78);max-width:440px}
+.space-card .go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:12px;letter-spacing:.16em;color:var(--bronze-l);transition:transform .3s,color .3s}
+.space-card:hover .go{transform:translateX(4px);color:#fff}
+.s1{grid-column:span 7;height:520px}
+.s2{grid-column:span 5;height:520px}
+.s3{grid-column:span 5;height:380px}
+.s4{grid-column:span 7;height:380px}
+
+/* rooms */
+.rooms-bg{background:var(--limestone)}
+.room-tabs{display:flex;gap:0;border-bottom:1px solid #d9d6cf;margin-bottom:56px}
+.room-tabs button{padding:18px 0;margin-right:56px;font-size:15px;letter-spacing:.1em;color:var(--muted);position:relative}
+.room-tabs button.on{color:var(--graphite)}
+.room-tabs button.on::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--graphite)}
+.room{display:grid;grid-template-columns:7fr 5fr;gap:clamp(44px,5vw,84px);align-items:stretch}
+.room-visual{position:relative;height:520px;overflow:hidden;background:#cfc7b9}
+.room-visual img{transition:filter 1.2s ease,opacity .6s}
+.room-visual.dusk img{filter:brightness(.62) sepia(.35) saturate(1.25) hue-rotate(-8deg) contrast(1.05)}
+.room-visual .tint{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 40%,rgba(255,170,90,.28),rgba(20,21,23,.35) 70%);opacity:0;transition:opacity 1.2s}
+.room-visual.dusk .tint{opacity:1}
+.light-toggle{position:absolute;left:24px;bottom:24px;display:flex;background:rgba(255,255,255,.95);z-index:2}
+.light-toggle button{height:40px;padding:0 22px;font-size:13px;letter-spacing:.12em}
+.light-toggle button.on{background:var(--graphite);color:#fff}
+.light-info{position:absolute;right:24px;bottom:24px;z-index:2;color:#fff;font-size:12px;letter-spacing:.18em;text-align:right;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.room-info{display:flex;flex-direction:column;padding:8px 0}
+.room-info h3{font-family:var(--serif);font-weight:500;font-size:36px;letter-spacing:.06em;margin:14px 0 8px}
+.room-info .en{font-size:12px;letter-spacing:.24em;color:var(--muted)}
+.room-info .desc{margin:28px 0;color:#4a4b4f;line-height:1.95}
+.specs{border-top:1px solid var(--graphite)}
+.specs div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #d9d6cf;font-size:14px}
+.specs dt{color:var(--muted)}
+.room-foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;padding-top:36px}
+.price{font-family:var(--serif);font-size:34px}
+.price small{font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:6px}
+.price sup{font-size:16px;margin-right:4px;vertical-align:top;position:relative;top:6px}
+.fade{animation:fadeIn .7s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* smart control (dark) */
+.dark{background:var(--night);color:#fff}
+.dark .sec-head p{color:#A1A4AA}
+.dark .eyebrow{color:var(--bronze-l)}
+.control{display:grid;grid-template-columns:6fr 6fr;gap:clamp(44px,5vw,84px);align-items:center}
+.panel{background:var(--graphite);border:1px solid var(--line-d);height:540px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.panel .top{position:absolute;top:28px;left:32px;right:32px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.2em;color:#A1A4AA}
+.dial{position:relative;width:300px;height:300px}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}
+.dial .core{position:absolute;inset:62px;border-radius:50%;background:#202125;border:1px solid var(--line-d);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dial .lbl{font-size:10px;letter-spacing:.32em;color:#A1A4AA}
+.dial .num{font-size:52px;font-weight:300;letter-spacing:-.01em;line-height:1.1;margin:6px 0;font-variant-numeric:tabular-nums}
+.dial .unit{font-size:12px;color:var(--bronze-l);letter-spacing:.14em}
+.dial-ctrl{display:flex;gap:16px;align-items:center;margin-top:28px}
+.dial-ctrl button.pm{width:44px;height:44px;border:1px solid var(--line-d);font-size:18px;color:#fff;transition:.3s}
+.dial-ctrl button.pm:hover{border-color:var(--bronze-l);color:var(--bronze-l)}
+.modes{display:flex;gap:8px;margin-top:22px}
+.modes button{height:36px;width:96px;border:1px solid var(--line-d);background:#232428;font-size:12px;letter-spacing:.12em;color:#A1A4AA;transition:.3s}
+.modes button.on{background:var(--bronze);border-color:var(--bronze);color:#fff}
+.scenes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.scene{border:1px solid var(--line-d);padding:24px;text-align:left;transition:.35s;color:#fff}
+.scene:hover{border-color:#55575d}
+.scene h5{font-size:16px;font-weight:500;letter-spacing:.04em;margin-bottom:8px}
+.scene p{font-size:13px;color:#A1A4AA;font-variant-numeric:tabular-nums}
+.scene.on{background:#F4F2ED;border-color:#F4F2ED;color:var(--graphite)}
+.scene.on p{color:var(--muted)}
+.scene.on h5{color:var(--graphite)}
+.ctl-points{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid var(--line-d);padding-top:28px}
+.ctl-points h6{font-size:14px;font-weight:500;margin-bottom:6px}
+.ctl-points p{font-size:12px;color:#A1A4AA;line-height:1.7}
+.control h2{font-family:var(--serif);font-weight:400;font-size:44px;letter-spacing:.04em;margin:16px 0 18px;line-height:1.3}
+.control .intro{color:#A1A4AA;line-height:1.9;max-width:520px}
+
+/* dining */
+.dining{display:grid;grid-template-columns:7fr 5fr;gap:clamp(48px,5vw,80px);align-items:center}
+.dining .d-img1{height:500px;overflow:hidden}
+.dining .d-text h3{font-family:var(--serif);font-weight:500;font-size:34px;letter-spacing:.06em;margin:14px 0 20px}
+.dining .d-text p{color:#4a4b4f;line-height:1.95;margin-bottom:30px}
+.menu-list{border-top:1px solid var(--graphite);margin-bottom:36px}
+.menu-list li{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:16px 10px;margin:0 -10px;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer;transition:background .25s,color .25s}
+.menu-list li:hover{background:#FAF9F6}
+.menu-list li:hover .m-time{color:var(--bronze)}
+.menu-list li span:last-child{color:var(--muted);font-variant-numeric:tabular-nums;transition:color .25s}
+.menu-list .m-act{font-size:11px;letter-spacing:.12em;color:var(--bronze);margin-left:12px;opacity:0;transition:opacity .25s}
+.menu-list li:hover .m-act{opacity:1}
+
+/* membership */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.mcard{height:300px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s}
+.mcard:hover{transform:translateY(-6px)}
+.mcard .row{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.22em}
+.mcard h4{font-family:var(--serif);font-weight:400;font-size:34px;letter-spacing:.04em}
+.mcard .club{font-size:13px;margin-top:8px;opacity:.75}
+.m1{border:1px solid var(--graphite);color:var(--graphite)}
+.m1 .row span{color:var(--muted)}
+.m2{background:linear-gradient(135deg,#664F38 0%,#463525 100%);border:1px solid #7A6046;color:#fff;--beam:#D8C2A3}
+.m2 .row span{color:#E5D4BC}
+.m3{background:var(--graphite);color:#fff;--beam:#C2B29C}
+.m3 h4,.m3 .row span{color:var(--bronze-l)}
+.benefits{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.benefits ul{list-style:none;font-size:14px;color:#4a4b4f}
+.benefits li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.benefits li::before{content:"";width:10px;height:1px;background:var(--bronze);margin-top:11px;flex:none}
+.member-cta{display:flex;justify-content:space-between;align-items:center;margin-top:64px;padding:40px 48px;background:var(--limestone)}
+.member-cta h4{font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:.06em}
+.member-cta p{font-size:14px;color:var(--muted);margin-top:4px}
+
+/* journey */
+.journey{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;border-top:1px solid var(--graphite)}
+.step{padding:32px 0 0;position:relative}
+.step .no{font-family:var(--serif);font-size:40px;color:var(--bronze);line-height:1}
+.step h5{font-size:16px;font-weight:500;margin:20px 0 4px}
+.step .k{font-size:11px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.step p{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.8}
+.step.peak::before{content:"PEAK";position:absolute;top:-11px;left:0;background:var(--bronze);color:#fff;font-size:10px;letter-spacing:.2em;padding:3px 8px}
+
+/* materials band */
+.mat{display:grid;grid-template-columns:6.5fr 5.5fr;gap:clamp(48px,5.5vw,84px);align-items:center}
+.mat-media{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.mat-media .img{height:480px;overflow:hidden}
+.mat .txt{padding:0;display:flex;flex-direction:column;justify-content:center}
+.mat h3{font-family:var(--serif);font-weight:400;font-size:38px;letter-spacing:.06em;margin:16px 0 36px}
+.mat dl div{padding:18px 0;border-top:1px solid var(--line)}
+.mat dt{font-weight:500;font-size:15px;margin-bottom:4px}
+.mat dd{font-size:13px;color:var(--muted)}
+
+/* location */
+.loc{display:grid;grid-template-columns:5fr 7fr;gap:clamp(44px,5vw,84px)}
+.loc h3{font-family:var(--serif);font-weight:500;font-size:34px;letter-spacing:.06em;margin:16px 0 28px}
+.loc .info div{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:110px 1fr;font-size:14px}
+.loc .info span:first-child{color:var(--muted)}
+.map{height:460px;background:var(--limestone);position:relative;overflow:hidden;border:1px solid var(--line)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map .pin{position:absolute;left:56%;top:46%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.map .pin .tag{background:var(--graphite);color:#fff;font-size:12px;letter-spacing:.14em;padding:10px 16px;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.map .pin .stem{width:1px;height:28px;background:var(--graphite)}
+.map .pin .dot{width:9px;height:9px;background:var(--bronze);border-radius:50%;box-shadow:0 0 0 6px rgba(154,132,106,.2)}
+.map .legend{position:absolute;left:24px;bottom:20px;font-size:11px;letter-spacing:.16em;color:var(--muted)}
+
+/* newsletter + footer */
+footer{background:var(--graphite);color:#fff;padding:110px 0 44px}
+.f-top{display:grid;grid-template-columns:4fr 2fr 2fr 4fr;gap:48px;padding-bottom:80px;border-bottom:1px solid var(--line-d)}
+.f-brand p{color:#A1A4AA;font-size:13px;margin-top:28px;line-height:1.9}
+.f-col h6{font-size:11px;letter-spacing:.22em;color:var(--bronze-l);font-weight:500;margin-bottom:22px}
+.f-col a{display:block;font-size:14px;color:#cfd0d3;padding:6px 0;transition:.3s}
+.f-col a:hover{color:#fff}
+.news h6{font-size:11px;letter-spacing:.22em;color:var(--bronze-l);font-weight:500;margin-bottom:14px}
+.news p{color:#A1A4AA;font-size:13px;margin-bottom:24px}
+.news form{display:flex;border-bottom:1px solid #55575d}
+.news input{flex:1;background:none;border:0;outline:0;color:#fff;font:inherit;font-size:14px;padding:14px 0}
+.news input::placeholder{color:#6b6d72}
+.news button{font-size:13px;letter-spacing:.14em;color:var(--bronze-l)}
+.f-bottom{display:flex;justify-content:space-between;padding-top:36px;font-size:12px;letter-spacing:.1em;color:#7b7d82}
+.f-bottom div{display:flex;gap:28px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;display:none}
+.modal.open{display:block}
+.modal .mask{position:absolute;inset:0;background:rgba(20,21,23,.55);backdrop-filter:blur(4px);animation:fadeIn .3s}
+.drawer{position:absolute;top:0;right:0;bottom:0;width:560px;background:#fff;padding:36px 52px 48px;overflow:auto;animation:slideIn .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes slideIn{from{transform:translateX(100%)}to{transform:none}}
+.drawer-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.drawer .close{position:static;font-size:13px;letter-spacing:.16em;color:var(--muted);padding:4px 0;transition:color .25s}
+.drawer .close:hover{color:var(--graphite)}
+.drawer h3{font-family:var(--serif);font-weight:500;font-size:28px;letter-spacing:.06em;margin:14px 0 8px}
+.drawer .sum{font-size:13px;color:var(--muted);padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:12px}
+/* editable stay & dining controls inside drawer */
+.stay-box{border:1px solid var(--line);padding:16px 20px;margin:16px 0 18px;background:#FAF9F6}
+.stay-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.stay-grid.three{grid-template-columns:repeat(3,1fr)}
+.stay-full{grid-column:1 / -1}
+.stay-cell{display:flex;flex-direction:column;min-width:0}
+.stay-cell label,.stay-lbl{font-size:10px;letter-spacing:.18em;color:var(--bronze);text-transform:uppercase;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.stay-cell select,.stay-cell input{font:inherit;font-size:14px;border:0;border-bottom:1px solid #d9d6cf;background:transparent;color:var(--graphite);padding:6px 0;outline:0;width:100%;min-width:0;border-radius:0;cursor:pointer;transition:border-color .25s}
+.stay-cell select:focus,.stay-cell input:focus{border-color:var(--graphite)}
+.stay-steppers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}
+.s-step{display:flex;flex-direction:column;gap:6px}
+.s-step span{font-size:11px;color:var(--muted);letter-spacing:.08em}
+.s-step .ctrl{display:flex;align-items:center;justify-content:space-between;border:1px solid #d9d6cf;background:#fff;height:32px;padding:0 4px}
+.s-step .ctrl button{width:24px;height:24px;font-size:15px;line-height:1;color:var(--graphite);transition:background .2s}
+.s-step .ctrl button:hover{background:var(--limestone)}
+.s-step .ctrl b{font-weight:500;font-size:13px;font-variant-numeric:tabular-nums}
+.dm-sessions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.dm-ses{border:1px solid var(--line);padding:12px 14px;text-align:left;background:#fff;transition:.25s}
+.dm-ses:hover{border-color:var(--graphite)}
+.dm-ses b{display:block;font-size:14px;font-weight:500;margin-bottom:2px}
+.dm-ses small{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.dm-ses.on{background:var(--graphite);border-color:var(--graphite);color:#fff}
+.dm-ses.on small{color:var(--bronze-l)}
+.dm-slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.dm-slot{height:38px;border:1px solid var(--line);background:#fff;font-size:13px;font-variant-numeric:tabular-nums;transition:.2s}
+.dm-slot:hover{border-color:var(--graphite)}
+.dm-slot.on{background:var(--graphite);border-color:var(--graphite);color:#fff}
+.dm-summary{display:flex;justify-content:space-between;align-items:center;margin:28px 0 18px;padding-top:16px;border-top:1px solid var(--graphite);font-size:13px;gap:12px}
+.dm-summary b{font-weight:500;color:var(--graphite);font-variant-numeric:tabular-nums;text-align:right}
+.field select{width:100%;border:0;border-bottom:1px solid var(--line);font:inherit;font-size:15px;padding:12px 0;outline:0;background:transparent;color:var(--graphite);border-radius:0;cursor:pointer;transition:.3s}
+.field select:focus{border-color:var(--graphite)}
+.opt{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);cursor:pointer;transition:.3s}
+.opt .thumb{height:90px;overflow:hidden;background:#d9d3c7}
+.opt h5{font-family:var(--serif);font-size:18px;font-weight:500;letter-spacing:.04em}
+.opt p{font-size:12px;color:var(--muted);margin:4px 0 10px}
+.opt .pr{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.opt .radio{width:16px;height:16px;border:1px solid #bbb;display:inline-block;position:relative}
+.opt.on .radio{border-color:var(--graphite)}
+.opt.on .radio::after{content:"";position:absolute;inset:3px;background:var(--bronze)}
+.opt.on{background:linear-gradient(90deg,transparent,rgba(244,242,237,.8))}
+.field{margin-top:24px}
+.field label{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;color:var(--bronze);margin-bottom:2px}
+.field input{width:100%;border:0;border-bottom:1px solid var(--line);font:inherit;font-size:15px;padding:12px 0;outline:0;transition:.3s}
+.field input:focus{border-color:var(--graphite)}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:36px 0 22px;padding-top:20px;border-top:1px solid var(--graphite)}
+.total .serif{font-size:30px}
+.drawer .btn{width:100%}
+.done{text-align:center;padding-top:120px}
+.done .emblem{width:56px;height:56px;margin:0 auto 32px;color:var(--graphite)}
+.done h3{margin-bottom:14px}
+.done p{color:var(--muted);font-size:14px;line-height:1.9}
+.done .code{font-size:28px;letter-spacing:.3em;margin:32px 0;font-variant-numeric:tabular-nums}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);background:var(--graphite);color:#fff;padding:14px 26px;font-size:13px;letter-spacing:.08em;opacity:0;transition:.4s;z-index:120;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* narrow-window desktop safety net */
+@media (max-width:1080px){
+  :root{--gutter:clamp(48px,6vw,88px)}
+  header nav{gap:24px}
+  .hero{height:auto;min-height:660px;padding:132px 0 52px;gap:36px}
+  .hero-row{flex-direction:column;align-items:flex-start;gap:16px}
+  .hero-meta{text-align:left;padding-bottom:0}
+  .booking form{grid-template-columns:1fr 1fr}
+  .bk-field{border-bottom:1px solid var(--line)}
+  .booking .btn{grid-column:1 / -1;height:54px}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:20px;margin-bottom:44px}
+  .essence,.room,.control,.dining,.mat,.loc{grid-template-columns:1fr}
+  .essence .img,.room-visual,.dining .d-img1,.panel{height:440px}
+  .s1,.s2,.s3,.s4{grid-column:span 12;height:380px}
+  .journey{grid-template-columns:repeat(2,1fr);gap:28px 36px}
+  .cards,.benefits{grid-template-columns:1fr}
+  .member-cta{flex-direction:column;align-items:flex-start;gap:20px;padding:32px}
+  .f-top{grid-template-columns:1fr 1fr;gap:36px}
+  .f-bottom{flex-direction:column;gap:16px}
+  .drawer{width:min(560px,100%);padding:40px 32px}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG emblem symbol: 8×8 closed portal · 1:2:1 bays · bronze beam at 5X -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="emblem" viewBox="0 0 80 80">
+    <path d="M22 49h36" stroke="var(--beam,#9A846A)" stroke-width="4.5" fill="none"/>
+    <rect x="4" y="4" width="72" height="72" fill="none" stroke="currentColor" stroke-width="4.5"/>
+    <path d="M22 4v72M58 4v72" fill="none" stroke="currentColor" stroke-width="4.5"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header id="hdr">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="度间 GRAD HOTEL 首页">
+      <svg class="emblem"><use href="#emblem"/></svg>
+      <span class="bar"></span>
+      <span class="cn">度间</span>
+      <span class="en">GRAD HOTEL</span>
+    </a>
+    <nav>
+      <a href="#spaces" data-i18n="nav_spaces">空间</a>
+      <a href="#rooms" data-i18n="nav_rooms">客房</a>
+      <a href="#dining" data-i18n="nav_dining">餐饮</a>
+      <a href="#control" data-i18n="nav_control">智控</a>
+      <a href="#club" data-i18n="nav_club">会员</a>
+    </nav>
+    <div class="h-right">
+      <div class="lang"><span class="on" data-lang="zh">CN</span> / <span data-lang="en">EN</span></div>
+      <button class="btn" data-book data-i18n="nav_book">预订</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="bg ph"><img src="images/hero.jpg" alt="度间酒店建筑外立面与夜间倒影水池" onerror="this.remove()"></div>
+  <div class="hero-content">
+    <div class="wrap hero-row">
+      <div class="hero-copy">
+        <div class="eyebrow">Measured Calm · Grad Hotel</div>
+        <h1 data-i18n="hero_title">以度为尺，居于光影</h1>
+        <p class="sub" data-i18n="hero_sub">建筑尺度克制 × 无感智能退居幕后 —— 让光线、材质与温湿度自然回应居者</p>
+      </div>
+      <div class="hero-meta" data-i18n-html="hero_meta">HANGZHOU · XIXI<br>30.27°N / 120.07°E</div>
+    </div>
+  </div>
+
+  <div class="booking">
+    <div class="wrap">
+      <form id="bkForm" autocomplete="off">
+        <div class="bk-field">
+          <label for="bkDest" data-i18n="bk_dest">目的地 Destination</label>
+          <select id="bkDest">
+            <option value="hz">杭州 · 西溪度间</option>
+            <option value="sh">上海 · 武康度间（即将开幕）</option>
+            <option value="sz">苏州 · 平江度间（即将开幕）</option>
+          </select>
+        </div>
+        <div class="bk-field">
+          <label for="bkIn" data-i18n="bk_in">入住 Check-in</label>
+          <input type="date" id="bkIn">
+        </div>
+        <div class="bk-field">
+          <label for="bkOut" data-i18n="bk_out">离店 Check-out</label>
+          <input type="date" id="bkOut">
+        </div>
+        <div class="bk-field" id="guestField">
+          <label data-i18n="bk_guests">宾客与客房 Guests</label>
+          <div class="val" id="guestVal">2 成人 · 1 间</div>
+          <div class="bk-pop">
+            <div class="stepper"><span data-i18n="st_adults">成人</span><div class="ctrl"><button type="button" data-g="a" data-d="-1">−</button><b id="gA">2</b><button type="button" data-g="a" data-d="1">+</button></div></div>
+            <div class="stepper"><span data-i18n="st_children">儿童</span><div class="ctrl"><button type="button" data-g="c" data-d="-1">−</button><b id="gC">0</b><button type="button" data-g="c" data-d="1">+</button></div></div>
+            <div class="stepper"><span data-i18n="st_rooms">房间</span><div class="ctrl"><button type="button" data-g="r" data-d="-1">−</button><b id="gR">1</b><button type="button" data-g="r" data-d="1">+</button></div></div>
+          </div>
+        </div>
+        <button class="btn btn-dark" type="submit" data-i18n="bk_submit">查询空房</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESSENCE ============ -->
+<section class="sec">
+  <div class="wrap essence">
+    <div class="img ph rv"><img src="images/lobby.jpg" alt="度间大堂：洞石墙面与木百叶光影" onerror="this.remove()"></div>
+    <div class="rv">
+      <div class="eyebrow">01 · Brand Essence</div>
+      <h2 data-i18n-html="ess_title">静气，<br>是当代最稀缺的奢华</h2>
+      <div class="tag">MEASURED CALM · GRAD HOTEL</div>
+      <p class="lead" data-i18n="ess_lead">在传统奢华的繁复堆砌与科技连锁的冰冷效率之间，度间选择第三种答案：以 1:2:1 的建筑开间界定空间秩序，以洞石、亚麻与拉丝古铜包裹静音智控。智能不再是满墙面板，而是隐于墙后、恰到好处的温度。</p>
+      <div class="triad">
+        <div><span class="n">01 · SCALE</span><h4 data-i18n="tri_1_t">尺 · 度</h4><p data-i18n-html="tri_1_d">1:2:1 建筑比例与克制留白，<br>消解空间视觉冗余。</p></div>
+        <div><span class="n">02 · WARMTH</span><h4 data-i18n="tri_2_t">温 · 度</h4><p data-i18n-html="tri_2_d">自然矿物肌理与无感智控，<br>精准回应身心节律。</p></div>
+        <div><span class="n">03 · MEASURE</span><h4 data-i18n="tri_3_t">节 · 度</h4><p data-i18n-html="tri_3_d">去繁就简的礼宾边界，<br>恰到好处的静谧陪伴。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPACES ============ -->
+<section class="sec" id="spaces" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">02 · Spaces</div><h2 data-i18n="sp_title">建筑光影与空间秩序</h2></div>
+      <p data-i18n="sp_sub">从城市立面到掌心器物，每一处收口、字距与光线切过墙面的角度，都经过同一把尺的丈量。</p>
+    </div>
+    <div class="spaces">
+      <a class="space-card s1 rv" href="#rooms">
+        <div class="img ph"><img src="images/corridor.jpg" alt="清水混凝土柱廊与水院" onerror="this.remove()"></div>
+        <div class="cap"><div class="eyebrow">Water Colonnade</div><h3 data-i18n="sp_1_t">光之柱廊</h3><p data-i18n="sp_1_d">天光沿清水混凝土柱列倾泻，倒映于静水，构成抵达客房前的降噪序曲。</p><span class="go" data-i18n="sp_1_go">探索客房空间 →</span></div>
+      </a>
+      <a class="space-card s2 rv" href="#dining">
+        <div class="img ph"><img src="images/tearoom.jpg" alt="静谧书吧与东方茶席" onerror="this.remove()"></div>
+        <div class="cap"><div class="eyebrow">Library & Tea Room</div><h3 data-i18n="sp_2_t">静谧书吧 · 茶席</h3><p data-i18n="sp_2_d">挑高书墙与洞石茶台，周末 48 小时关掉通知，重新校准节奏。</p><span class="go" data-i18n="sp_2_go">餐饮与东方茶席 →</span></div>
+      </a>
+      <a class="space-card s3 rv" href="#materials">
+        <div class="img ph"><img src="images/plaque.jpg" alt="拉丝古铜内嵌房号牌与微水泥墙面" onerror="this.remove()"></div>
+        <div class="cap"><div class="eyebrow">Architectural Wayfinding</div><h3 data-i18n="sp_3_t">空间导视与收口</h3><p data-i18n="sp_3_d">3mm 拉丝古铜齐平内嵌微水泥墙面，微光静默指引。</p><span class="go" data-i18n="sp_3_go">材质与工艺标准 →</span></div>
+      </a>
+      <a class="space-card s4 rv" href="#journey">
+        <div class="img ph"><img src="images/ritual.jpg" alt="手作粗陶茶壶与无酸棉纸盲压欢迎函" onerror="this.remove()"></div>
+        <div class="cap"><div class="eyebrow">Welcome Tea Ritual</div><h3 data-i18n="sp_4_t">入户迎宾茶席</h3><p data-i18n="sp_4_d">洞石茶台预置手作粗陶茶器与无酸棉纸盲压欢迎函。</p><span class="go" data-i18n="sp_4_go">全流程居停体验 →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROOMS ============ -->
+<section class="sec rooms-bg" id="rooms">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">03 · Guestrooms</div><h2 data-i18n="rm_title">客房空间语境</h2></div>
+      <p data-i18n="rm_sub">预订前即可切换晨光 / 暮色实景，直观感知客房在不同时段的自然光影与色温。</p>
+    </div>
+    <div class="room-tabs rv" id="roomTabs"></div>
+    <div class="room rv" id="roomView"></div>
+  </div>
+</section>
+
+<!-- ============ SMART CONTROL ============ -->
+<section class="sec dark" id="control">
+  <div class="wrap control">
+    <div class="panel rv">
+      <div class="top"><span>ROOM 0804</span><span id="sceneName">归宁 CALM</span></div>
+      <div class="dial">
+        <svg viewBox="0 0 340 340" id="ticks"></svg>
+        <div class="core">
+          <span class="lbl" id="dialLbl">TEMPERATURE</span>
+          <span class="num" id="dialNum">22.5°</span>
+          <span class="unit" id="dialUnit">室温调节</span>
+        </div>
+      </div>
+      <div class="dial-ctrl">
+        <button class="pm" id="minus" aria-label="降低">−</button>
+        <div class="modes" style="margin:0">
+          <button class="on" data-mode="temp" data-i18n="m_temp">室温</button>
+          <button data-mode="cct" data-i18n="m_cct">色温</button>
+          <button data-mode="louvre" data-i18n="m_louvre">百叶</button>
+        </div>
+        <button class="pm" id="plus" aria-label="升高">+</button>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="eyebrow">04 · Degree System</div>
+      <h2 data-i18n-html="ctl_title">品牌名即交互语言<br>“度数”智控</h2>
+      <p class="intro" data-i18n="ctl_intro">将“度间”具象为室内温度、色温度与百叶开合度。手机 30 秒无感入户，NFC 贴近门锁即开启；夜间界面自动转为暗色，杜绝睡前刺眼白屏。</p>
+      <div class="scenes" id="scenes"></div>
+      <div class="ctl-points">
+        <div><h6>Zero Friction</h6><p data-i18n="ctl_p1">离店前在线开票，抵店直通电梯。</p></div>
+        <div><h6>NFC Seamless Key</h6><p data-i18n="ctl_p2">电子房卡预生成，静音入户。</p></div>
+        <div><h6>Calm UI</h6><p data-i18n="ctl_p3">全天候视觉静谧，零光污染睡眠。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DINING ============ -->
+<section class="sec" id="dining">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">05 · Dining & Tea</div><h2 data-i18n="dn_title">餐饮与东方茶席</h2></div>
+      <p data-i18n="dn_sub">以嗅觉、触觉与东方茶席完成感官记忆闭环 —— 雪松 · 苔藓 · 暖琥珀。</p>
+    </div>
+    <div class="dining">
+      <div class="d-img1 ph rv"><img src="images/dining.jpg" alt="度间餐厅洞石长桌" onerror="this.remove()"></div>
+      <div class="d-text rv">
+        <div class="eyebrow">Restaurant · 2F</div>
+        <h3 data-i18n="dn_name">「间」餐厅</h3>
+        <p data-i18n="dn_desc">一张十二米的洞石长桌，手作粗陶器皿，时令江南食材。晨间手冲咖啡为商旅高管备好状态，暮色时分以一壶热茶归宁。</p>
+        <ul class="menu-list">
+          <li data-meal="0"><span data-i18n="meal_0">晨间早餐 · Breakfast</span><span class="m-time">07:00 — 10:30<em class="m-act" style="font-style:normal" data-i18n="meal_book">预约 →</em></span></li>
+          <li data-meal="1"><span data-i18n="meal_1">时令午餐 · Lunch</span><span class="m-time">11:30 — 14:00<em class="m-act" style="font-style:normal" data-i18n="meal_book">预约 →</em></span></li>
+          <li data-meal="2"><span data-i18n="meal_2">东方茶席 · Tea Ritual</span><span class="m-time">14:00 — 18:00<em class="m-act" style="font-style:normal" data-i18n="meal_book">预约 →</em></span></li>
+          <li data-meal="3"><span data-i18n="meal_3">暮色晚餐 · Dinner</span><span class="m-time">17:30 — 21:30<em class="m-act" style="font-style:normal" data-i18n="meal_book">预约 →</em></span></li>
+        </ul>
+        <button class="btn btn-line" id="diningBookBtn" data-i18n="dn_btn">预约餐位 · 选择时段</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE BAND ============ -->
+<section class="quote-band ph">
+  <img src="images/facade-night.jpg" alt="夜间玄武岩立面与拉丝古铜格栅微光" onerror="this.remove()">
+  <div class="wrap">
+    <div class="eyebrow">Natural Side Light</div>
+    <h3 data-i18n-html="quote_title">推开房门那一刻，<br>只留绝对的安静与克制。</h3>
+  </div>
+</section>
+
+<!-- ============ GUEST JOURNEY ============ -->
+<section class="sec" id="journey">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">06 · Guest Journey</div><h2 data-i18n="jr_title">一次居停，五个刻度</h2></div>
+      <p data-i18n="jr_sub">消解传统酒店“排队、寻路、操作复杂”三大情绪断层，视觉逐级降噪，情绪逐级升温。</p>
+    </div>
+    <div class="journey rv">
+      <div class="step"><div class="no">01</div><h5 data-i18n="jr_1_t">线上直订选房</h5><span class="k">Before Arrival</span><p data-i18n="jr_1_d">画册级官网房态直选，预生成 NFC 电子房卡。</p></div>
+      <div class="step"><div class="no">02</div><h5 data-i18n="jr_2_t">静音礼宾切换</h5><span class="k">Lobby</span><p data-i18n="jr_2_d">玄武岩立牌与雪松香氛，免排队直通客房电梯。</p></div>
+      <div class="step"><div class="no">03</div><h5 data-i18n="jr_3_t">光影渐暗降噪</h5><span class="k">Corridor</span><p data-i18n="jr_3_d">线性方向导视、吸音微水泥与古铜房号牌微光。</p></div>
+      <div class="step peak"><div class="no">04</div><h5 data-i18n="jr_4_t">“度数”智控沉浸</h5><span class="k">Guestroom</span><p data-i18n="jr_4_d">2700K 暮色光、22.5°C 恒温，迎宾茶席与矿石备品。</p></div>
+      <div class="step"><div class="no">05</div><h5 data-i18n="jr_5_t">无感退房留念</h5><span class="k">Departure</span><p data-i18n="jr_5_d">一键电子发票、免查房，赠无酸棉纸雪松香卡。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MATERIALS ============ -->
+<section class="sec" id="materials" style="padding-top:0">
+  <div class="wrap mat">
+    <div class="mat-media rv">
+      <div class="img ph"><img src="images/materials.jpg" alt="洞石、微水泥、原色亚麻与拉丝古铜材质样板" onerror="this.remove()"></div>
+      <div class="img ph"><img src="images/amenities.jpg" alt="定制雪松与矿石香调磨砂琥珀玻璃洗护瓶" onerror="this.remove()"></div>
+    </div>
+    <div class="txt rv">
+      <div class="eyebrow">07 · Material & Craft</div>
+      <h3 data-i18n="mt_title">材质与工艺</h3>
+      <dl>
+        <div><dt data-i18n="mt_1_t">拉丝古铜</dt><dd data-i18n="mt_1_d">3mm 实心古铜 · 化学蚀刻 0.4mm · 房号牌与门庭铭牌</dd></div>
+        <div><dt data-i18n="mt_2_t">洞石与微水泥</dt><dd data-i18n="mt_2_d">CNC 阴刻 2.0mm · 哑光面处理 · 大堂背景墙</dd></div>
+        <div><dt data-i18n="mt_3_t">原色亚麻</dt><dd data-i18n="mt_3_d">库尔兹哑光古铜金热烫 · 客房服务指南与织物礼袋</dd></div>
+        <div><dt data-i18n="mt_4_t">纯棉特种纸</dt><dd data-i18n="mt_4_d">450–600g 棉纸 · 0.3mm 无色盲压 · 欢迎函与房卡套</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEMBERSHIP ============ -->
+<section class="sec" id="club">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">08 · Grad Club</div><h2 data-i18n="cb_title">会员计划 · 石 / 铜 / 度</h2></div>
+      <p data-i18n="cb_sub">官网与小程序直订专享最优价，以房卡权益沉淀每一次居停。</p>
+    </div>
+    <div class="cards rv">
+      <div class="mcard m1"><div class="row"><svg class="emblem" style="width:24px;height:24px"><use href="#emblem"/></svg><span>TIER 01</span></div><div><h4 data-i18n="cb_1_t">石 · STONE</h4><div class="club" data-i18n="cb_1_s">GRAD CLUB · 常规会员</div></div></div>
+      <div class="mcard m2"><div class="row"><svg class="emblem" style="width:24px;height:24px;color:#fff"><use href="#emblem"/></svg><span>TIER 02</span></div><div><h4 data-i18n="cb_2_t">铜 · BRONZE</h4><div class="club" data-i18n="cb_2_s">GRAD CLUB · 进阶会员</div></div></div>
+      <div class="mcard m3"><div class="row"><svg class="emblem" style="width:24px;height:24px;color:#fff"><use href="#emblem"/></svg><span>TIER 03</span></div><div><h4 data-i18n="cb_3_t">度 · GRAD</h4><div class="club" data-i18n="cb_3_s">GRAD CLUB · 尊享会员</div></div></div>
+    </div>
+    <div class="benefits rv">
+      <ul><li data-i18n="cb_1_b1">直订会员价 95 折</li><li data-i18n="cb_1_b2">NFC 电子房卡 · 无感入住</li><li data-i18n="cb_1_b3">免费 Wi-Fi 与晨间手冲咖啡</li></ul>
+      <ul><li data-i18n="cb_2_b1">直订会员价 9 折</li><li data-i18n="cb_2_b2">延迟退房至 14:00</li><li data-i18n="cb_2_b3">房型礼遇升级（视房态）</li></ul>
+      <ul><li data-i18n="cb_3_b1">直订会员价 85 折</li><li data-i18n="cb_3_b2">延迟退房至 16:00 · 欢迎茶席</li><li data-i18n="cb_3_b3">季刊《度》限量别册寄送</li></ul>
+    </div>
+    <div class="member-cta rv">
+      <div><h4 data-i18n="cb_cta_t">加入 GRAD CLUB</h4><p data-i18n="cb_cta_d">注册即享石级会员礼遇，首次直订赠送东方茶席体验一次。</p></div>
+      <button class="btn btn-bronze" id="joinClubBtn" data-i18n="cb_cta_btn">立即加入</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION ============ -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap loc">
+    <div class="rv">
+      <div class="eyebrow">09 · Location</div>
+      <h3 data-i18n="loc_title">杭州 · 西溪度间</h3>
+      <div class="info">
+        <div><span data-i18n="loc_addr_l">地址</span><span data-i18n="loc_addr_v">浙江省杭州市西湖区西溪路 804 号</span></div>
+        <div><span data-i18n="loc_tel_l">电话</span><span>+86 571 8804 0804</span></div>
+        <div><span data-i18n="loc_mail_l">邮箱</span><span>stay@gradhotel.com</span></div>
+        <div><span data-i18n="loc_time_l">入住 / 退房</span><span data-i18n="loc_time_v">14:00 后 / 12:00 前</span></div>
+        <div><span data-i18n="loc_tr_l">交通</span><span data-i18n="loc_tr_v">距杭州东站 35 分钟 · 萧山机场 50 分钟</span></div>
+      </div>
+    </div>
+    <div class="map rv" aria-label="Location Map">
+      <svg viewBox="0 0 700 460" preserveAspectRatio="xMidYMid slice">
+        <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#E5E2DA" stroke-width="1"/></pattern></defs>
+        <rect width="700" height="460" fill="url(#g)"/>
+        <path d="M0 330 C140 300 220 360 330 320 S520 250 700 290" fill="none" stroke="#cfd6d0" stroke-width="38"/>
+        <path d="M60 0 L180 460 M0 140 L700 180 M470 0 L420 460" stroke="#fff" stroke-width="12"/>
+        <path d="M0 140 L700 180" stroke="#ddd8cd" stroke-width="1"/>
+        <ellipse cx="160" cy="240" rx="90" ry="60" fill="#dfe4df"/>
+        <text id="mapWetland" x="120" y="245" font-size="12" fill="#5A665E" letter-spacing="3">西溪湿地</text>
+        <text id="mapRiver" x="560" y="300" font-size="11" fill="#8b8f8c" letter-spacing="3">西溪河</text>
+      </svg>
+      <div class="pin"><div class="tag"><svg class="emblem" style="width:16px;height:16px;color:#fff"><use href="#emblem"/></svg><span data-i18n="map_pin">度间 GRAD HOTEL</span></div><div class="stem"></div><div class="dot"></div></div>
+      <div class="legend">MAP · NOT TO SCALE</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="logo" style="color:#fff">
+          <svg class="emblem" style="width:40px;height:40px"><use href="#emblem"/></svg>
+          <span class="bar" style="height:30px"></span><span class="cn" style="font-size:24px">度间</span><span class="en">GRAD HOTEL</span>
+        </div>
+        <p data-i18n-html="ft_tagline">以度为尺 · 居于光影之间<br>Measured Calm · Intelligent Modern Boutique Hotel</p>
+      </div>
+      <div class="f-col"><h6>EXPLORE</h6><a href="#spaces" data-i18n="nav_spaces">空间</a><a href="#rooms" data-i18n="nav_rooms">客房</a><a href="#dining" data-i18n="nav_dining">餐饮</a><a href="#control" data-i18n="ft_ctl">度数智控</a></div>
+      <div class="f-col"><h6>SERVICE</h6><a href="#club">GRAD CLUB</a><a href="#" data-book data-i18n="ft_book">在线预订</a><a href="#" data-i18n="ft_inv">发票服务</a><a href="#" data-i18n="ft_faq">常见问题</a></div>
+      <div class="news">
+        <h6 data-i18n="ft_news_t">季刊《度》· QUARTERLY</h6>
+        <p data-i18n="ft_news_d">每季一期城市光影与居停美学别册，订阅电子版。</p>
+        <form id="newsForm"><input type="email" required placeholder="您的邮箱地址" data-i18n-ph="ft_news_ph"><button data-i18n="ft_news_btn">订阅 →</button></form>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 GRAD HOTEL. ALL RIGHTS RESERVED.</span>
+      <div><a href="#" data-i18n="ft_priv">隐私政策</a><a href="#" data-i18n="ft_terms">使用条款</a><span>WWW.GRADHOTEL.COM</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BOOKING DRAWER ============ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="mask" data-close></div>
+  <aside class="drawer" role="dialog" aria-label="Reservation">
+    <div class="drawer-bar">
+      <span class="eyebrow" id="drawerEyebrow">Reservation · Step 1 / 2</span>
+      <button class="close" data-close data-i18n="dr_close">关闭 ✕</button>
+    </div>
+    <div id="drawerBody"></div>
+  </aside>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ---------- i18n ---------- */
+const I18N = {
+  zh: {
+    doc_title: '度间 GRAD HOTEL · 以度为尺，居于光影',
+    nav_spaces: '空间', nav_rooms: '客房', nav_dining: '餐饮', nav_control: '智控', nav_club: '会员', nav_book: '预订',
+    hero_title: '以度为尺，居于光影',
+    hero_sub: '建筑尺度克制 × 无感智能退居幕后 —— 让光线、材质与温湿度自然回应居者',
+    hero_meta: 'HANGZHOU · XIXI<br>30.27°N / 120.07°E',
+    bk_dest: '目的地 Destination', bk_in: '入住 Check-in', bk_out: '离店 Check-out', bk_guests: '宾客与客房 Guests', bk_submit: '查询空房',
+    st_adults: '成人', st_children: '儿童', st_rooms: '房间',
+    ess_title: '静气，<br>是当代最稀缺的奢华',
+    ess_lead: '在传统奢华的繁复堆砌与科技连锁的冰冷效率之间，度间选择第三种答案：以 1:2:1 的建筑开间界定空间秩序，以洞石、亚麻与拉丝古铜包裹静音智控。智能不再是满墙面板，而是隐于墙后、恰到好处的温度。',
+    tri_1_t: '尺 · 度', tri_1_d: '1:2:1 建筑比例与克制留白，<br>消解空间视觉冗余。',
+    tri_2_t: '温 · 度', tri_2_d: '自然矿物肌理与无感智控，<br>精准回应身心节律。',
+    tri_3_t: '节 · 度', tri_3_d: '去繁就简的礼宾边界，<br>恰到好处的静谧陪伴。',
+    sp_title: '建筑光影与空间秩序',
+    sp_sub: '从城市立面到掌心器物，每一处收口、字距与光线切过墙面的角度，都经过同一把尺的丈量。',
+    sp_1_t: '光之柱廊', sp_1_d: '天光沿清水混凝土柱列倾泻，倒映于静水，构成抵达客房前的降噪序曲。', sp_1_go: '探索客房空间 →',
+    sp_2_t: '静谧书吧 · 茶席', sp_2_d: '挑高书墙与洞石茶台，周末 48 小时关掉通知，重新校准节奏。', sp_2_go: '餐饮与东方茶席 →',
+    sp_3_t: '空间导视与收口', sp_3_d: '3mm 拉丝古铜齐平内嵌微水泥墙面，微光静默指引。', sp_3_go: '材质与工艺标准 →',
+    sp_4_t: '入户迎宾茶席', sp_4_d: '洞石茶台预置手作粗陶茶器与无酸棉纸盲压欢迎函。', sp_4_go: '全流程居停体验 →',
+    rm_title: '客房空间语境', rm_sub: '预订前即可切换晨光 / 暮色实景，直观感知客房在不同时段的自然光影与色温。',
+    m_temp: '室温', m_cct: '色温', m_louvre: '百叶',
+    ctl_title: '品牌名即交互语言<br>“度数”智控',
+    ctl_intro: '将“度间”具象为室内温度、色温度与百叶开合度。手机 30 秒无感入户，NFC 贴近门锁即开启；夜间界面自动转为暗色，杜绝睡前刺眼白屏。',
+    ctl_p1: '离店前在线开票，抵店直通电梯。', ctl_p2: '电子房卡预生成，静音入户。', ctl_p3: '全天候视觉静谧，零光污染睡眠。',
+    dn_title: '餐饮与东方茶席', dn_sub: '以嗅觉、触觉与东方茶席完成感官记忆闭环 —— 雪松 · 苔藓 · 暖琥珀。',
+    dn_name: '「间」餐厅', dn_desc: '一张十二米的洞石长桌，手作粗陶器皿，时令江南食材。晨间手冲咖啡为商旅高管备好状态，暮色时分以一壶热茶归宁。',
+    meal_0: '晨间早餐 · Breakfast', meal_1: '时令午餐 · Lunch', meal_2: '东方茶席 · Tea Ritual', meal_3: '暮色晚餐 · Dinner', meal_book: '预约 →',
+    dn_btn: '预约餐位 · 选择时段',
+    quote_title: '推开房门那一刻，<br>只留绝对的安静与克制。',
+    jr_title: '一次居停，五个刻度', jr_sub: '消解传统酒店“排队、寻路、操作复杂”三大情绪断层，视觉逐级降噪，情绪逐级升温。',
+    jr_1_t: '线上直订选房', jr_1_d: '画册级官网房态直选，预生成 NFC 电子房卡。',
+    jr_2_t: '静音礼宾切换', jr_2_d: '玄武岩立牌与雪松香氛，免排队直通客房电梯。',
+    jr_3_t: '光影渐暗降噪', jr_3_d: '线性方向导视、吸音微水泥与古铜房号牌微光。',
+    jr_4_t: '“度数”智控沉浸', jr_4_d: '2700K 暮色光、22.5°C 恒温，迎宾茶席与矿石备品。',
+    jr_5_t: '无感退房留念', jr_5_d: '一键电子发票、免查房，赠无酸棉纸雪松香卡。',
+    mt_title: '材质与工艺',
+    mt_1_t: '拉丝古铜', mt_1_d: '3mm 实心古铜 · 化学蚀刻 0.4mm · 房号牌与门庭铭牌',
+    mt_2_t: '洞石与微水泥', mt_2_d: 'CNC 阴刻 2.0mm · 哑光面处理 · 大堂背景墙',
+    mt_3_t: '原色亚麻', mt_3_d: '库尔兹哑光古铜金热烫 · 客房服务指南与织物礼袋',
+    mt_4_t: '纯棉特种纸', mt_4_d: '450–600g 棉纸 · 0.3mm 无色盲压 · 欢迎函与房卡套',
+    cb_title: '会员计划 · 石 / 铜 / 度', cb_sub: '官网与小程序直订专享最优价，以房卡权益沉淀每一次居停。',
+    cb_1_t: '石 · STONE', cb_1_s: 'GRAD CLUB · 常规会员',
+    cb_2_t: '铜 · BRONZE', cb_2_s: 'GRAD CLUB · 进阶会员',
+    cb_3_t: '度 · GRAD', cb_3_s: 'GRAD CLUB · 尊享会员',
+    cb_1_b1: '直订会员价 95 折', cb_1_b2: 'NFC 电子房卡 · 无感入住', cb_1_b3: '免费 Wi-Fi 与晨间手冲咖啡',
+    cb_2_b1: '直订会员价 9 折', cb_2_b2: '延迟退房至 14:00', cb_2_b3: '房型礼遇升级（视房态）',
+    cb_3_b1: '直订会员价 85 折', cb_3_b2: '延迟退房至 16:00 · 欢迎茶席', cb_3_b3: '季刊《度》限量别册寄送',
+    cb_cta_t: '加入 GRAD CLUB', cb_cta_d: '注册即享石级会员礼遇，首次直订赠送东方茶席体验一次。', cb_cta_btn: '立即加入',
+    loc_title: '杭州 · 西溪度间', loc_addr_l: '地址', loc_addr_v: '浙江省杭州市西湖区西溪路 804 号',
+    loc_tel_l: '电话', loc_mail_l: '邮箱', loc_time_l: '入住 / 退房', loc_time_v: '14:00 后 / 12:00 前',
+    loc_tr_l: '交通', loc_tr_v: '距杭州东站 35 分钟 · 萧山机场 50 分钟',
+    map_pin: '度间 GRAD HOTEL', map_wetland: '西溪湿地', map_river: '西溪河',
+    ft_tagline: '以度为尺 · 居于光影之间<br>Measured Calm · Intelligent Modern Boutique Hotel',
+    ft_ctl: '度数智控', ft_book: '在线预订', ft_inv: '发票服务', ft_faq: '常见问题',
+    ft_news_t: '季刊《度》· QUARTERLY', ft_news_d: '每季一期城市光影与居停美学别册，订阅电子版。',
+    ft_news_ph: '您的邮箱地址', ft_news_btn: '订阅 →', ft_priv: '隐私政策', ft_terms: '使用条款',
+    dr_close: '关闭 ✕',
+    toast_club: '欢迎加入 GRAD CLUB · 注册链接已发送',
+    toast_news: '订阅成功 · 下一期《度》将发送至您的邮箱'
+  },
+  en: {
+    doc_title: 'GRAD HOTEL · Measured Calm',
+    nav_spaces: 'Spaces', nav_rooms: 'Rooms', nav_dining: 'Dining', nav_control: 'Smart', nav_club: 'Club', nav_book: 'Reserve',
+    hero_title: 'Measured by Scale, Dwelling in Light',
+    hero_sub: 'Architectural restraint × invisible intelligence — where light, stone, and climate quietly respond to you.',
+    hero_meta: 'HANGZHOU · XIXI<br>30.27°N / 120.07°E',
+    bk_dest: 'Destination', bk_in: 'Check-in', bk_out: 'Check-out', bk_guests: 'Guests & Rooms', bk_submit: 'Check Availability',
+    st_adults: 'Adults', st_children: 'Children', st_rooms: 'Rooms',
+    ess_title: 'Stillness,<br>the Rarest Modern Luxury',
+    ess_lead: 'Between ornate traditional luxury and sterile tech-chain efficiency, GRAD chooses a third path: ordering space through 1:2:1 architectural bays, and wrapping silent smart controls in travertine, linen, and brushed bronze. Intelligence disappears behind the wall, leaving only effortless warmth.',
+    tri_1_t: 'Scale', tri_1_d: '1:2:1 architectural proportions and calm negative space dissolve visual noise.',
+    tri_2_t: 'Warmth', tri_2_d: 'Natural mineral textures and ambient intelligence attune to your rhythm.',
+    tri_3_t: 'Poise', tri_3_d: 'Unintrusive hospitality with measured boundaries and quiet presence.',
+    sp_title: 'Architectural Light & Spatial Order',
+    sp_sub: 'From the urban facade to tactile objects in hand, every joint, kerning, and angle of grazing light is measured by the same quiet rule.',
+    sp_1_t: 'The Water Colonnade', sp_1_d: 'Daylight pours down exposed concrete pillars onto still water — an acoustic prelude before reaching your room.', sp_1_go: 'Explore Guestrooms →',
+    sp_2_t: 'Quiet Library & Tea Lounge', sp_2_d: 'Double-height timber bookshelves and a travertine tea counter — mute notifications for 48 hours and recalibrate.', sp_2_go: 'Dining & Tea Ritual →',
+    sp_3_t: 'Wayfinding & Detailing', sp_3_d: '3mm solid brushed bronze recessed flush into micro-cement walls, guided by warm grazing light.', sp_3_go: 'Materials & Craft →',
+    sp_4_t: 'In-Room Welcome Tea', sp_4_d: 'Handmade stoneware teapot and blind-debossed cotton welcome card awaiting on your travertine table.', sp_4_go: 'The Five-Step Journey →',
+    rm_title: 'Guestroom Sanctuary', rm_sub: 'Preview Morning and Dusk ambiance before booking — experience how natural light and Kelvin warmth transform each space.',
+    m_temp: 'Temp', m_cct: 'Light', m_louvre: 'Louvres',
+    ctl_title: 'Our Name as Interface:<br>The Degree System',
+    ctl_intro: 'Translating GRAD ("Degree & Space") into room temperature, color Kelvin, and louvre angle. Unlock via NFC in 30 seconds; night dark mode eliminates harsh screen glare before sleep.',
+    ctl_p1: 'Direct-to-lift arrival & one-tap digital invoicing.', ctl_p2: 'Pre-issued mobile NFC key for silent entry.', ctl_p3: 'Auto night dark UI for zero light-pollution sleep.',
+    dn_title: 'Dining & Eastern Tea Ritual', dn_sub: 'Completing a sensory circle through scent, touch, and tea — Cedar · Moss · Warm Amber.',
+    dn_name: 'JIAN Restaurant', dn_desc: 'A twelve-meter travertine communal table, handmade stoneware, and seasonal Jiangnan produce. Pour-over coffee sets the morning focus; a warm pot of tea restores evening calm.',
+    meal_0: 'Morning Breakfast', meal_1: 'Seasonal Lunch', meal_2: 'Eastern Tea Ritual', meal_3: 'Dusk Dinner', meal_book: 'Book →',
+    dn_btn: 'Reserve a Table · Select Time',
+    quote_title: 'The moment the door opens,<br>only absolute quiet and restraint remain.',
+    jr_title: 'One Stay, Five Measured Moments', jr_sub: 'Eliminating lobby queues, confusing signage, and cluttered switches — visual noise fades step by step as calm deepens.',
+    jr_1_t: 'Direct Digital Booking', jr_1_d: 'Editorial room selection with a pre-issued mobile NFC key.',
+    jr_2_t: 'Silent Arrival', jr_2_d: 'Basalt totem, cedar scent, and queue-free access straight to the lift.',
+    jr_3_t: 'Corridor Decrescendo', jr_3_d: 'Linear wayfinding, acoustic micro-cement, and softly lit bronze room plaques.',
+    jr_4_t: 'Degree System Immersion', jr_4_d: '2700K dusk lighting, 22.5°C climate, welcome tea ritual, and botanical amenities.',
+    jr_5_t: 'Seamless Departure', jr_5_d: 'One-tap digital invoice, no checkout wait, and a cedar-scented cotton card.',
+    mt_title: 'Material & Craft',
+    mt_1_t: 'Brushed Bronze', mt_1_d: '3mm solid bronze · 0.4mm chemical etching · Room plaques & signage',
+    mt_2_t: 'Travertine & Micro-cement', mt_2_d: '2.0mm CNC carving · Matte finish · Lobby monolith walls',
+    mt_3_t: 'Natural Belgian Linen', mt_3_d: 'Kurz matte bronze foil stamp · In-room compendiums & textile bags',
+    mt_4_t: 'Cotton Fine Paper', mt_4_d: '450–600g cotton stock · 0.3mm blind deboss · Welcome cards & sleeves',
+    cb_title: 'GRAD CLUB · Stone / Bronze / Grad', cb_sub: 'Exclusive direct-booking rates and seamless privileges curated across every stay.',
+    cb_1_t: 'STONE', cb_1_s: 'GRAD CLUB · Classic Tier',
+    cb_2_t: 'BRONZE', cb_2_s: 'GRAD CLUB · Elevated Tier',
+    cb_3_t: 'GRAD', cb_3_s: 'GRAD CLUB · Signature Tier',
+    cb_1_b1: '5% off direct member rates', cb_1_b2: 'Mobile NFC key & seamless check-in', cb_1_b3: 'Complimentary Wi-Fi & morning pour-over',
+    cb_2_b1: '10% off direct member rates', cb_2_b2: 'Late check-out until 14:00', cb_2_b3: 'Complimentary room upgrade (subject to availability)',
+    cb_3_b1: '15% off direct member rates', cb_3_b2: 'Late check-out until 16:00 & welcome tea ritual', cb_3_b3: 'Limited-edition print of Quarterly "GRAD"',
+    cb_cta_t: 'Join GRAD CLUB', cb_cta_d: 'Enroll instantly at Stone tier and enjoy a complimentary tea ritual on your first direct stay.', cb_cta_btn: 'Join Now',
+    loc_title: 'Hangzhou · Xixi GRAD', loc_addr_l: 'Address', loc_addr_v: 'No. 804 Xixi Road, Xihu District, Hangzhou, China',
+    loc_tel_l: 'Telephone', loc_mail_l: 'Email', loc_time_l: 'Check-in / out', loc_time_v: 'From 14:00 / Before 12:00',
+    loc_tr_l: 'Transit', loc_tr_v: '35 min to Hangzhou East Station · 50 min to HGH Airport',
+    map_pin: 'GRAD HOTEL', map_wetland: 'Xixi Wetland', map_river: 'Xixi River',
+    ft_tagline: 'Measured by Scale · Dwelling in Light<br>Intelligent Modern Boutique Hotel',
+    ft_ctl: 'Degree System', ft_book: 'Online Booking', ft_inv: 'Invoicing', ft_faq: 'FAQ',
+    ft_news_t: 'QUARTERLY · JOURNAL', ft_news_d: 'Seasonal print & digital essay on urban light and calm living.',
+    ft_news_ph: 'Your email address', ft_news_btn: 'Subscribe →', ft_priv: 'Privacy Policy', ft_terms: 'Terms of Use',
+    dr_close: 'Close ✕',
+    toast_club: 'Welcome to GRAD CLUB · Registration link sent',
+    toast_news: 'Subscribed · The next issue of GRAD Quarterly is on its way'
+  }
+};
+const DEST_LIST = [
+  { id:'hz', zh:'杭州 · 西溪度间', en:'Hangzhou · Xixi GRAD' },
+  { id:'sh', zh:'上海 · 武康度间（即将开幕）', en:'Shanghai · Wukang GRAD (Opening Soon)' },
+  { id:'sz', zh:'苏州 · 平江度间（即将开幕）', en:'Suzhou · Pingjiang GRAD (Opening Soon)' }
+];
+const SEAT_LIST = [
+  { id:'window', zh:'临窗木百叶雅座', en:'Window Timber-Louvre Table' },
+  { id:'table', zh:'十二米洞石长桌（共享主桌）', en:'12m Travertine Communal Table' },
+  { id:'private', zh:'静谧茶席半包厢', en:'Semi-Private Tea Alcove' }
+];
+let lang = 'zh';
+try { const saved = localStorage.getItem('grad_lang'); if (saved === 'en' || saved === 'zh') lang = saved; } catch (e) {}
+const t = k => (I18N[lang] && I18N[lang][k]) || I18N.zh[k] || k;
+const destLabel = id => { const d = DEST_LIST.find(x => x.id === id) || DEST_LIST[0]; return d[lang]; };
+const seatLabel = id => { const s = SEAT_LIST.find(x => x.id === id) || SEAT_LIST[0]; return s[lang]; };
+
+/* ---------- Data ---------- */
+const ROOMS = [
+  { id:'a', img:'images/room-a.jpg', price:1280, en:'TRAVERTINE KING',
+    name:{zh:'洞石光影大床房', en:'Travertine Light King'},
+    desc:{zh:'微水泥墙面承接百叶切出的光影刻度，原色亚麻床品与炭黑木质床头柜，落地木百叶外是西溪的树影。', en:'Micro-cement walls catch measured stripes of light through timber louvres, paired with raw linen bedding and a dark oak bedside bench overlooking Xixi foliage.'},
+    specs:{zh:[['面积','42 ㎡'],['床型','1.8m 特大床'],['景观','庭院林景 · 落地百叶'],['入住','2 成人']], en:[['Size','42 ㎡'],['Bed','1.8m King Bed'],['View','Courtyard & Timber Louvres'],['Occupancy','2 Adults']]} },
+  { id:'b', img:'images/room-b.jpg', price:1180, en:'LINEN TWIN',
+    name:{zh:'亚麻静眠双床房', en:'Linen Stillness Twin'},
+    desc:{zh:'纯白亚麻与斜切窗影构成最安静的画面。2700K 助眠光环境一键切换，为商旅高管保留绝对的睡眠质量。', en:'Crisp white linen and diagonal window shadows compose pure stillness. One-tap 2700K dusk lighting safeguards restorative sleep for discerning travelers.'},
+    specs:{zh:[['面积','38 ㎡'],['床型','1.35m 双床'],['景观','城市天际线'],['入住','2 成人']], en:[['Size','38 ㎡'],['Bed','1.35m Twin Beds'],['View','City Skyline'],['Occupancy','2 Adults']]} },
+  { id:'c', img:'images/suite.jpg', price:2680, en:'GRAD STUDIO SUITE',
+    name:{zh:'度 · 书房套房', en:'GRAD Studio Suite'},
+    desc:{zh:'独立书房与茶席起居，挑高书墙与洞石茶台。为建筑师与创意人保留一张画册级的工作台面。', en:'A dedicated study and tea living room with double-height timber bookshelves and a travertine table — crafted for architects and creatives.'},
+    specs:{zh:[['面积','76 ㎡'],['床型','2.0m 特大床'],['景观','水院柱廊'],['入住','2 成人 + 1 儿童']], en:[['Size','76 ㎡'],['Bed','2.0m Super King'],['View','Water Colonnade View'],['Occupancy','2 Adults + 1 Child']]} }
+];
+const SCENES = [
+  { n:{zh:'01 · 晨光 Wake', en:'01 · Wake'}, tag:{zh:'晨光 WAKE', en:'WAKE'}, temp:23.0, cct:4000, louvre:80 },
+  { n:{zh:'02 · 专注 Focus', en:'02 · Focus'}, tag:{zh:'专注 FOCUS', en:'FOCUS'}, temp:22.0, cct:4500, louvre:50 },
+  { n:{zh:'03 · 归宁 Calm', en:'03 · Calm'}, tag:{zh:'归宁 CALM', en:'CALM'}, temp:22.5, cct:2700, louvre:20 },
+  { n:{zh:'04 · 深眠 Sleep', en:'04 · Sleep'}, tag:{zh:'深眠 SLEEP', en:'SLEEP'}, temp:21.0, cct:2200, louvre:0 }
+];
+
+/* ---------- Helpers ---------- */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const toast = msg => { const el=$('#toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('show'),2600); };
+const fmtD = d => `${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
+const iso = d => d.toISOString().slice(0,10);
+const imgTag = (src,alt) => `<img src="${src}" alt="${alt}" onerror="this.remove()">`;
+const fmtGuests = () => lang === 'en'
+  ? `${G.a} ${G.a>1?'Adults':'Adult'}${G.c?` · ${G.c} ${G.c>1?'Children':'Child'}`:''} · ${G.r} ${G.r>1?'Rooms':'Room'}`
+  : `${G.a} 成人${G.c?` · ${G.c} 儿童`:''} · ${G.r} 间`;
+const fmtNights = n => lang === 'en' ? `${n} ${n>1?'Nights':'Night'}` : `${n} 晚`;
+const fmtTotalLabel = n => lang === 'en'
+  ? `Total · ${fmtNights(n)} × ${G.r} ${G.r>1?'Rooms':'Room'} (Tax incl.)`
+  : `合计 · ${n} 晚 × ${G.r} 间（含税）`;
+const fmtParty = n => lang === 'en' ? `${n} ${n>1?'Guests':'Guest'}` : `${n} 位`;
+const lightText = () => lang === 'en'
+  ? (dusk ? '18:40 · 2700K · Louvres 20%' : '08:20 · 4000K · Louvres 80%')
+  : (dusk ? '18:40 · 2700K · 百叶 20%' : '08:20 · 4000K · 百叶 80%');
+
+/* ---------- Header ---------- */
+const hdr = $('#hdr');
+const onScroll = () => hdr.classList.toggle('solid', scrollY > window.innerHeight*0.7);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+/* ---------- Booking bar ---------- */
+const today = new Date(); const dIn = new Date(today); dIn.setDate(today.getDate()+1); const dOut = new Date(dIn); dOut.setDate(dIn.getDate()+2);
+$('#bkIn').value = iso(dIn); $('#bkOut').value = iso(dOut); $('#bkIn').min = iso(today);
+$('#bkIn').addEventListener('change', e=>{ const i=new Date(e.target.value+'T00:00:00'), o=new Date($('#bkOut').value+'T00:00:00'); if(o<=i){ i.setDate(i.getDate()+1); $('#bkOut').value=iso(i);} $('#bkOut').min=e.target.value; });
+const G = {a:2,c:0,r:1}, LIM={a:[1,8],c:[0,4],r:[1,4]};
+const gf = $('#guestField');
+gf.addEventListener('click', e=>{ if(e.target.closest('.bk-pop')) return; gf.classList.toggle('open'); });
+document.addEventListener('click', e=>{ if(!gf.contains(e.target)) gf.classList.remove('open'); });
+$$('[data-g]').forEach(b=>b.onclick=()=>{ const k=b.dataset.g; G[k]=Math.min(LIM[k][1],Math.max(LIM[k][0],G[k]+ +b.dataset.d));
+  syncHeroBar(); });
+$('#bkForm').addEventListener('submit', e=>{ e.preventDefault(); openBooking(); });
+
+/* ---------- Rooms ---------- */
+let roomIdx = 0, dusk = false;
+function renderTabs(){ $('#roomTabs').innerHTML = ROOMS.map((r,i)=>`<button class="${i===roomIdx?'on':''}" data-i="${i}">${r.name[lang]}</button>`).join('');
+  $$('#roomTabs button').forEach(b=>b.onclick=()=>{ roomIdx=+b.dataset.i; renderTabs(); renderRoom(); }); }
+function renderRoom(){ const r=ROOMS[roomIdx];
+  $('#roomView').innerHTML = `
+    <div class="room-visual ${dusk?'dusk':''} fade" id="rv">
+      ${imgTag(r.img,r.name[lang])}<div class="tint"></div>
+      <div class="light-toggle"><button class="${!dusk?'on':''}" data-l="0">${lang==='en'?'Morning':'晨光 Morning'}</button><button class="${dusk?'on':''}" data-l="1">${lang==='en'?'Dusk':'暮色 Dusk'}</button></div>
+      <div class="light-info" id="lInfo">${lightText()}</div>
+    </div>
+    <div class="room-info fade">
+      <div class="eyebrow">Room ${String(roomIdx+1).padStart(2,'0')} / ${String(ROOMS.length).padStart(2,'0')}</div>
+      <h3>${r.name[lang]}</h3><div class="en">${r.en}</div>
+      <p class="desc">${r.desc[lang]}</p>
+      <dl class="specs">${r.specs[lang].map(s=>`<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join('')}</dl>
+      <div class="room-foot">
+        <div class="price"><sup>¥</sup>${r.price.toLocaleString()}<small>${lang==='en'?'/ night · Breakfast for 2':'/ 晚起 · 含双早'}</small></div>
+        <button class="btn btn-dark" data-room="${roomIdx}">${lang==='en'?'Reserve This Room':'预订此房型'}</button>
+      </div>
+    </div>`;
+  $$('#roomView [data-l]').forEach(b=>b.onclick=()=>{ dusk = b.dataset.l==='1';
+    $('#rv').classList.toggle('dusk',dusk); $$('#roomView [data-l]').forEach(x=>x.classList.toggle('on',x===b));
+    $('#lInfo').textContent = lightText(); });
+  $('#roomView [data-room]').onclick = ()=>openBooking(roomIdx);
+}
+
+/* ---------- Smart control dial ---------- */
+const state = {temp:22.5, cct:2700, louvre:20, mode:'temp', scene:2};
+const MODES = {
+  temp:{lbl:'TEMPERATURE', unit:{zh:'室温调节', en:'Room Temp'}, min:16, max:28, step:.5, fmt:v=>v.toFixed(1)+'°'},
+  cct:{lbl:'COLOR TEMP', unit:{zh:'色温调节', en:'Color Temp'}, min:2200, max:5000, step:100, fmt:v=>v+'K'},
+  louvre:{lbl:'LOUVRES', unit:{zh:'百叶开合', en:'Louvre Angle'}, min:0, max:100, step:10, fmt:v=>v+'%'}
+};
+const ticksSvg = $('#ticks'); const N=48;
+(function buildTicks(){ let h=`<circle cx="170" cy="170" r="160" fill="none" stroke="#2E3035"/>`;
+  for(let i=0;i<N;i++){ const a=(-225+ i*(270/(N-1)))*Math.PI/180, long=i%4===0, r1=long?128:134, r2=146;
+    h+=`<line data-t="${i}" x1="${170+r1*Math.cos(a)}" y1="${170+r1*Math.sin(a)}" x2="${170+r2*Math.cos(a)}" y2="${170+r2*Math.sin(a)}" stroke="#3a3c41" stroke-width="${long?2:1.4}"/>`; }
+  ticksSvg.innerHTML=h; })();
+function renderDial(){ const m=MODES[state.mode], v=state[state.mode];
+  $('#dialLbl').textContent=m.lbl; $('#dialUnit').textContent=m.unit[lang]; $('#dialNum').textContent=m.fmt(v);
+  const k=Math.round((v-m.min)/(m.max-m.min)*(N-1));
+  $$('#ticks line').forEach((l,i)=>l.setAttribute('stroke', i<=k ? (i===k?'#F4F2ED':'#C2B29C') : '#3a3c41'));
+}
+function updateSceneName(){
+  $('#sceneName').textContent = state.scene >= 0 ? SCENES[state.scene].tag[lang] : (lang==='en'?'CUSTOM':'自定义 CUSTOM');
+}
+function renderScenes(){ $('#scenes').innerHTML = SCENES.map((s,i)=>`<button class="scene ${i===state.scene?'on':''}" data-s="${i}"><h5>${s.n[lang]}</h5><p>${s.temp.toFixed(1)}°C · ${s.cct}K · ${lang==='en'?'Louvres':'百叶'} ${s.louvre}%</p></button>`).join('');
+  $$('#scenes .scene').forEach(b=>b.onclick=()=>{ const s=SCENES[+b.dataset.s]; state.scene=+b.dataset.s; Object.assign(state,{temp:s.temp,cct:s.cct,louvre:s.louvre});
+    updateSceneName(); renderScenes(); animateDial(); }); }
+function animateDial(){ const el=$('#dialNum'); el.style.transition='opacity .25s'; el.style.opacity=.2; setTimeout(()=>{renderDial(); el.style.opacity=1;},220); }
+$$('[data-mode]').forEach(b=>b.onclick=()=>{ state.mode=b.dataset.mode; $$('[data-mode]').forEach(x=>x.classList.toggle('on',x===b)); renderDial(); });
+function nudge(d){ const m=MODES[state.mode]; state[state.mode]=Math.min(m.max,Math.max(m.min, +(state[state.mode]+d*m.step).toFixed(1))); state.scene=-1; updateSceneName(); renderScenes(); renderDial(); }
+$('#plus').onclick=()=>nudge(1); $('#minus').onclick=()=>nudge(-1);
+
+/* ---------- Booking & Dining Drawer ---------- */
+const modal=$('#modal');
+let sel=0, modalMode=null, lastConfirm=null;
+const formDraft = { name:'', tel:'', code:'' };
+const MEALS = [
+  { name:{zh:'晨间早餐', en:'Morning Breakfast'}, range:'07:00 — 10:30', slots:['07:00','07:30','08:00','08:30','09:00','09:30','10:00'] },
+  { name:{zh:'时令午餐', en:'Seasonal Lunch'}, range:'11:30 — 14:00', slots:['11:30','12:00','12:30','13:00','13:30'] },
+  { name:{zh:'东方茶席', en:'Eastern Tea Ritual'}, range:'14:00 — 18:00', slots:['14:00','14:30','15:00','15:30','16:00','16:30','17:00','17:30'] },
+  { name:{zh:'暮色晚餐', en:'Dusk Dinner'}, range:'17:30 — 21:30', slots:['17:30','18:00','18:30','19:00','19:30','20:00','20:30','21:00'] }
+];
+const D = { date: iso(dIn), meal: 3, slot: '18:30', guests: 2, seat: 'window', note: '' };
+const fmtISO = s => s ? fmtD(new Date(s+'T00:00:00')) : '';
+function nights(){ const n=Math.round((new Date($('#bkOut').value+'T00:00:00')-new Date($('#bkIn').value+'T00:00:00'))/864e5); return Math.max(1,n||1); }
+function syncHeroBar(){
+  $('#gA').textContent=G.a; $('#gC').textContent=G.c; $('#gR').textContent=G.r;
+  $('#guestVal').textContent=fmtGuests();
+}
+function updateDrawerTotals(){
+  const n=nights(), total=ROOMS[sel].price*n*G.r;
+  if($('#dNights')) $('#dNights').textContent=fmtNights(n);
+  if($('#dTotalLabel')) $('#dTotalLabel').textContent=fmtTotalLabel(n);
+  if($('#dTotalPrice')) $('#dTotalPrice').textContent=`¥${total.toLocaleString()}`;
+}
+function openModal(){ modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+function openBooking(i){ if(typeof i==='number') sel=i; modalMode='room'; renderDrawer(); openModal(); }
+function openDining(idx){
+  if(typeof idx==='number') D.meal=idx;
+  if(!MEALS[D.meal].slots.includes(D.slot)) D.slot=MEALS[D.meal].slots[Math.min(1,MEALS[D.meal].slots.length-1)];
+  modalMode='dining'; renderDining(); openModal();
+}
+function closeBooking(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; modalMode=null; }
+function validPhone(tel){ return lang==='en' ? /^\+?[0-9\s-]{7,18}$/.test(tel) : (/^1\d{10}$/.test(tel) || /^\+?[0-9\s-]{8,18}$/.test(tel)); }
+function renderRoomConfirm(c){
+  const en = lang==='en';
+  $('#drawerEyebrow').textContent='Step 2 / 2 · Confirmed';
+  $('#drawerBody').innerHTML = `<div class="done fade"><svg class="emblem"><use href="#emblem"/></svg>
+    <h3>${en?'Reservation Confirmed':'预订已确认'}</h3>
+    <p>${en?`We look forward to welcoming you, ${c.nm}.`:`${c.nm}，期待您的到来。`}<br>${destLabel(c.destId)} · ${ROOMS[c.roomIdx].name[lang]}<br>${fmtISO(c.inDate)} — ${fmtISO(c.outDate)} · ${fmtNights(c.nights)} · ${c.rooms} ${en?(c.rooms>1?'Rooms':'Room'):'间'}</p>
+    <div class="code serif">${c.code}</div>
+    <p>${en?`Your mobile NFC key will be sent to ${c.masked} at 12:00 on check-in day.<br>Proceed straight to the lift upon arrival.`:`NFC 电子房卡将于入住当日 12:00 发送至 ${c.masked}<br>抵店免排队，直通客房电梯。`}</p>
+    <button class="btn btn-line" style="margin-top:40px;width:auto" data-close>${en?'Done':'完成'}</button></div>`;
+  $$('#drawerBody [data-close]').forEach(b=>b.onclick=closeBooking);
+}
+function renderDiningConfirm(c){
+  const en = lang==='en';
+  $('#drawerEyebrow').textContent='Step 2 / 2 · Confirmed';
+  $('#drawerBody').innerHTML = `<div class="done fade"><svg class="emblem"><use href="#emblem"/></svg>
+    <h3>${en?'Table Reserved':'餐位预约已确认'}</h3>
+    <p>${en?`We look forward to hosting you, ${c.nm}.`:`${c.nm}，期待您的莅临。`}<br>${fmtISO(c.date)} · ${MEALS[c.meal].name[lang]} · ${c.slot}<br>${fmtParty(c.guests)} · ${seatLabel(c.seat)}</p>
+    <div class="code serif">${c.code}</div>
+    <p>${en?`Confirmation SMS sent to ${c.masked}.<br>Tables are held for 20 minutes; contact concierge for changes.`:`确认短信已发送至 ${c.masked}<br>席位将为您保留 20 分钟，如需调整请提前联系礼宾。`}</p>
+    <button class="btn btn-line" style="margin-top:40px;width:auto" data-close>${en?'Done':'完成'}</button></div>`;
+  $$('#drawerBody [data-close]').forEach(b=>b.onclick=closeBooking);
+}
+function renderDrawer(){
+  const en = lang==='en', n=nights(), total=ROOMS[sel].price*n*G.r, curDest=$('#bkDest').value;
+  $('#drawerEyebrow').textContent='Reservation · Step 1 / 2';
+  $('#drawerBody').innerHTML = `
+    <h3>${en?'Select Your Room':'选择房型'}</h3>
+    <div class="stay-box">
+      <div class="stay-grid">
+        <div class="stay-cell stay-full">
+          <label for="dDest">${en?'DESTINATION':'目的地 DESTINATION'}</label>
+          <select id="dDest">${DEST_LIST.map(d=>`<option value="${d.id}" ${d.id===curDest?'selected':''}>${d[lang]}</option>`).join('')}</select>
+        </div>
+        <div class="stay-cell">
+          <label for="dIn">${en?'CHECK-IN':'入住 CHECK-IN'}</label>
+          <input type="date" id="dIn" min="${iso(today)}" value="${$('#bkIn').value}">
+        </div>
+        <div class="stay-cell">
+          <label for="dOut">${en?'CHECK-OUT':'离店 CHECK-OUT'} <span id="dNights" style="color:var(--graphite);letter-spacing:.08em">${fmtNights(n)}</span></label>
+          <input type="date" id="dOut" min="${$('#bkIn').value}" value="${$('#bkOut').value}">
+        </div>
+      </div>
+      <div class="stay-steppers">
+        <div class="s-step"><span>${en?'Adults':'成人'}</span><div class="ctrl"><button type="button" data-dg="a" data-dd="-1">−</button><b id="dGA">${G.a}</b><button type="button" data-dg="a" data-dd="1">+</button></div></div>
+        <div class="s-step"><span>${en?'Children':'儿童'}</span><div class="ctrl"><button type="button" data-dg="c" data-dd="-1">−</button><b id="dGC">${G.c}</b><button type="button" data-dg="c" data-dd="1">+</button></div></div>
+        <div class="s-step"><span>${en?'Rooms':'房间'}</span><div class="ctrl"><button type="button" data-dg="r" data-dd="-1">−</button><b id="dGR">${G.r}</b><button type="button" data-dg="r" data-dd="1">+</button></div></div>
+      </div>
+    </div>
+    ${ROOMS.map((r,k)=>`<div class="opt ${k===sel?'on':''}" data-o="${k}"><div class="thumb">${imgTag(r.img,r.name[lang])}</div>
+      <div><h5>${r.name[lang]}</h5><p>${r.specs[lang][0][1]} · ${r.specs[lang][1][1]} · ${en?'Breakfast for 2 · Free cancel':'含双早 · 免费取消'}</p>
+      <div class="pr"><span>¥${r.price.toLocaleString()} <small style="color:#71717A">${en?'/ night':'/ 晚'}</small></span><span class="radio"></span></div></div></div>`).join('')}
+    <div class="field"><label>${en?'Guest Name':'入住人姓名'} <span>GUEST NAME</span></label><input id="fName" value="${formDraft.name}" placeholder="${en?'Full name':'请输入姓名'}"></div>
+    <div class="field"><label>${en?'Mobile Number':'手机号码'} <span>MOBILE</span></label><input id="fTel" value="${formDraft.tel}" placeholder="${en?'For mobile NFC key delivery':'用于接收 NFC 电子房卡'}"></div>
+    <div class="field"><label>${en?'Member / Promo Code':'会员 / 优惠码'} <span>GRAD CLUB</span></label><input id="fCode" value="${formDraft.code}" placeholder="${en?'GRAD CLUB ID (optional)':'GRAD CLUB 编号（选填）'}"></div>
+    <div class="total"><span id="dTotalLabel" style="font-size:13px;color:#71717A">${fmtTotalLabel(n)}</span><span class="serif" id="dTotalPrice">¥${total.toLocaleString()}</span></div>
+    <button class="btn btn-dark" id="confirm">${en?'Confirm Reservation':'确认预订'}</button>
+    <p style="font-size:12px;color:#71717A;margin-top:14px;text-align:center">${en?'Best rate guaranteed · Free cancellation 24h prior to check-in':'官网直订享最优价保证 · 入住前 24 小时免费取消'}</p>`;
+  $('#dDest').onchange = e => { $('#bkDest').value = e.target.value; };
+  $('#dIn').onchange = e => {
+    if(!e.target.value) return;
+    $('#bkIn').value = e.target.value;
+    $('#dOut').min = e.target.value;
+    $('#bkOut').min = e.target.value;
+    const iD = new Date(e.target.value+'T00:00:00'), oD = new Date($('#dOut').value+'T00:00:00');
+    if(oD <= iD){ iD.setDate(iD.getDate()+1); const next = iso(iD); $('#dOut').value = next; $('#bkOut').value = next; }
+    updateDrawerTotals();
+  };
+  $('#dOut').onchange = e => {
+    if(!e.target.value) return;
+    const iD = new Date($('#dIn').value+'T00:00:00'), oD = new Date(e.target.value+'T00:00:00');
+    if(oD <= iD){ iD.setDate(iD.getDate()+1); const next = iso(iD); e.target.value = next; }
+    $('#bkOut').value = e.target.value;
+    updateDrawerTotals();
+  };
+  $$('[data-dg]').forEach(b=>b.onclick=()=>{
+    const k=b.dataset.dg;
+    G[k]=Math.min(LIM[k][1],Math.max(LIM[k][0],G[k]+ +b.dataset.dd));
+    $('#dGA').textContent=G.a; $('#dGC').textContent=G.c; $('#dGR').textContent=G.r;
+    syncHeroBar(); updateDrawerTotals();
+  });
+  $$('#drawerBody .opt').forEach(el=>el.onclick=()=>{
+    sel=+el.dataset.o;
+    $$('#drawerBody .opt').forEach(x=>x.classList.toggle('on',x===el));
+    updateDrawerTotals();
+  });
+  $('#fName').oninput = e => formDraft.name = e.target.value;
+  $('#fTel').oninput = e => formDraft.tel = e.target.value;
+  $('#fCode').oninput = e => formDraft.code = e.target.value;
+  $('#confirm').onclick=()=>{
+    const nm=$('#fName').value.trim(), tel=$('#fTel').value.trim();
+    if(!nm){ $('#fName').focus(); return toast(en?'Please enter the guest name':'请填写入住人姓名'); }
+    if(!validPhone(tel)){ $('#fTel').focus(); return toast(en?'Please enter a valid mobile number':'请输入有效的手机号码'); }
+    const masked = tel.length>=7 ? tel.slice(0,3)+'****'+tel.slice(-4) : tel;
+    lastConfirm = { nm, masked, destId:$('#bkDest').value, roomIdx:sel, inDate:$('#bkIn').value, outDate:$('#bkOut').value, nights:nights(), rooms:G.r, code:'GH'+Math.random().toString().slice(2,8) };
+    modalMode = 'room-done';
+    renderRoomConfirm(lastConfirm);
+  };
+}
+function renderDiningSlots(){
+  $('#dmSlots').innerHTML = MEALS[D.meal].slots.map(ts=>`<button type="button" class="dm-slot ${ts===D.slot?'on':''}" data-slot="${ts}">${ts}</button>`).join('');
+  $$('#dmSlots .dm-slot').forEach(b=>b.onclick=()=>{
+    D.slot = b.dataset.slot;
+    $$('#dmSlots .dm-slot').forEach(x=>x.classList.toggle('on',x===b));
+    updateDiningSummary();
+  });
+}
+function updateDiningSummary(){
+  if($('#dmSummary')) $('#dmSummary').textContent = `${fmtISO(D.date)} · ${MEALS[D.meal].name[lang]} · ${D.slot} · ${fmtParty(D.guests)}`;
+}
+function renderDining(){
+  const en = lang==='en';
+  $('#drawerEyebrow').textContent='Dining & Tea · Step 1 / 2';
+  $('#drawerBody').innerHTML = `
+    <h3>${en?'JIAN Restaurant · Reserve Table':'「间」餐厅 · 预约餐位'}</h3>
+    <div class="sum">${en?'2F · 12m Travertine Table & Eastern Tea Lounge':'2F · 十二米洞石长桌与东方茶席'}</div>
+    <div class="stay-box">
+      <div class="stay-grid">
+        <div class="stay-cell">
+          <label for="dmDate">${en?'DATE':'用餐日期 DATE'}</label>
+          <input type="date" id="dmDate" min="${iso(today)}" value="${D.date}">
+        </div>
+        <div class="stay-cell">
+          <label>${en?'GUESTS':'用餐人数 GUESTS'}</label>
+          <div class="s-step" style="margin-top:2px"><div class="ctrl" style="height:34px"><button type="button" id="dmMinus">−</button><b id="dmGuests">${fmtParty(D.guests)}</b><button type="button" id="dmPlus">+</button></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="field" style="margin-top:20px">
+      <label>${en?'Session':'用餐时段'} <span>SESSION</span></label>
+      <div class="dm-sessions">
+        ${MEALS.map((m,i)=>`<button type="button" class="dm-ses ${i===D.meal?'on':''}" data-ses="${i}"><b>${m.name[lang]}</b><small>${m.range}</small></button>`).join('')}
+      </div>
+    </div>
+    <div class="field">
+      <label>${en?'Time Slot':'预约时间'} <span>TIME SLOT</span></label>
+      <div class="dm-slots" id="dmSlots"></div>
+    </div>
+    <div class="field">
+      <label for="dmSeat">${en?'Seating Preference':'席位偏好'} <span>SEATING</span></label>
+      <select id="dmSeat">
+        ${SEAT_LIST.map(s=>`<option value="${s.id}" ${s.id===D.seat?'selected':''}>${s[lang]}</option>`).join('')}
+      </select>
+    </div>
+    <div class="field"><label for="dmName">${en?'Guest Name':'预约人姓名'} <span>GUEST NAME</span></label><input id="dmName" value="${formDraft.name}" placeholder="${en?'Full name':'请输入姓名'}"></div>
+    <div class="field"><label for="dmTel">${en?'Mobile Number':'手机号码'} <span>MOBILE</span></label><input id="dmTel" value="${formDraft.tel}" placeholder="${en?'For SMS confirmation':'用于接收席位确认短信'}"></div>
+    <div class="field"><label for="dmNote">${en?'Special Request':'备注需求'} <span>SPECIAL REQUEST</span></label><input id="dmNote" value="${D.note}" placeholder="${en?'Optional: dietary notes, tea preference, occasion':'选填：忌口、茶品偏好或纪念日安排'}"></div>
+    <div class="dm-summary"><span style="color:#71717A">${en?'Selected':'已选时段'}</span><b id="dmSummary"></b></div>
+    <button class="btn btn-dark" id="confirmDining">${en?'Confirm Table Reservation':'确认预约餐位'}</button>
+    <p style="font-size:12px;color:#71717A;margin-top:14px;text-align:center">${en?'Tables are held for 20 minutes · Contact concierge to modify':'席位将为您保留 20 分钟 · 如需更改请致电礼宾台'}</p>`;
+  renderDiningSlots();
+  updateDiningSummary();
+  $('#dmDate').onchange = e => { if(e.target.value){ D.date = e.target.value; updateDiningSummary(); } };
+  $('#dmMinus').onclick = () => { D.guests = Math.max(1, D.guests-1); $('#dmGuests').textContent = fmtParty(D.guests); updateDiningSummary(); };
+  $('#dmPlus').onclick = () => { D.guests = Math.min(10, D.guests+1); $('#dmGuests').textContent = fmtParty(D.guests); updateDiningSummary(); };
+  $$('#drawerBody .dm-ses').forEach(b=>b.onclick=()=>{
+    D.meal = +b.dataset.ses;
+    if(!MEALS[D.meal].slots.includes(D.slot)) D.slot = MEALS[D.meal].slots[Math.min(1,MEALS[D.meal].slots.length-1)];
+    $$('#drawerBody .dm-ses').forEach(x=>x.classList.toggle('on',x===b));
+    renderDiningSlots(); updateDiningSummary();
+  });
+  $('#dmSeat').onchange = e => D.seat = e.target.value;
+  $('#dmName').oninput = e => formDraft.name = e.target.value;
+  $('#dmTel').oninput = e => formDraft.tel = e.target.value;
+  $('#dmNote').oninput = e => D.note = e.target.value;
+  $('#confirmDining').onclick = () => {
+    const nm=$('#dmName').value.trim(), tel=$('#dmTel').value.trim();
+    if(!nm){ $('#dmName').focus(); return toast(en?'Please enter your name':'请填写预约人姓名'); }
+    if(!validPhone(tel)){ $('#dmTel').focus(); return toast(en?'Please enter a valid mobile number':'请输入有效的手机号码'); }
+    const masked = tel.length>=7 ? tel.slice(0,3)+'****'+tel.slice(-4) : tel;
+    lastConfirm = { nm, masked, date:D.date, meal:D.meal, slot:D.slot, guests:D.guests, seat:D.seat, code:'GD'+Math.random().toString().slice(2,8) };
+    modalMode = 'dining-done';
+    renderDiningConfirm(lastConfirm);
+  };
+}
+
+function applyLang(next){
+  lang = next === 'en' ? 'en' : 'zh';
+  try { localStorage.setItem('grad_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+  document.title = t('doc_title');
+  $$('.lang span').forEach(s => s.classList.toggle('on', s.dataset.lang === lang));
+  $$('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  $$('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
+  $$('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  const bkDest = $('#bkDest');
+  if (bkDest) {
+    const curVal = bkDest.value || 'hz';
+    bkDest.innerHTML = DEST_LIST.map(d => `<option value="${d.id}" ${d.id===curVal?'selected':''}>${d[lang]}</option>`).join('');
+  }
+  const mw = $('#mapWetland'), mr = $('#mapRiver');
+  if (mw) mw.textContent = t('map_wetland');
+  if (mr) mr.textContent = t('map_river');
+  syncHeroBar();
+  renderTabs();
+  renderRoom();
+  renderDial();
+  updateSceneName();
+  renderScenes();
+  if (modal.classList.contains('open')) {
+    if (modalMode === 'room') renderDrawer();
+    else if (modalMode === 'dining') renderDining();
+    else if (modalMode === 'room-done' && lastConfirm) renderRoomConfirm(lastConfirm);
+    else if (modalMode === 'dining-done' && lastConfirm) renderDiningConfirm(lastConfirm);
+  }
+}
+
+$$('.lang span').forEach(s => s.onclick = () => applyLang(s.dataset.lang));
+document.addEventListener('click', e=>{
+  const b=e.target.closest('[data-book]');
+  if(b){ e.preventDefault(); openBooking(); return; }
+  const db=e.target.closest('#diningBookBtn');
+  if(db){ e.preventDefault(); openDining(); return; }
+  const dm=e.target.closest('[data-meal]');
+  if(dm){ e.preventDefault(); openDining(+dm.dataset.meal); return; }
+  const jc=e.target.closest('#joinClubBtn');
+  if(jc){ toast(t('toast_club')); return; }
+  const ts=e.target.closest('[data-toast]');
+  if(ts){ toast(ts.dataset.toast); return; }
+  const a=e.target.closest('a[href^="#"]');
+  if(a){
+    const href=a.getAttribute('href');
+    if(href==='#'){ e.preventDefault(); return; }
+    if(href==='#top'){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      history.replaceState(null,'','#top');
+      return;
+    }
+    const target=document.querySelector(href);
+    if(target){
+      e.preventDefault();
+      const top=target.getBoundingClientRect().top+window.scrollY-84;
+      window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+      history.replaceState(null,'',href);
+    }
+  }
+});
+$$('[data-close]').forEach(b=>b.onclick=closeBooking);
+addEventListener('keydown', e=>{ if(e.key==='Escape') closeBooking(); });
+$('#newsForm').addEventListener('submit', e=>{ e.preventDefault(); toast(t('toast_news')); e.target.reset(); });
+
+applyLang(lang);
+
+/* ---------- Reveal on scroll ---------- */
+const io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
