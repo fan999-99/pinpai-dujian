@@ -6,15 +6,12 @@
 <title>度间 GRAD HOTEL · 以度为尺，居于光影</title>
 <meta name="description" content="度间 GRAD HOTEL —— 智现代精品酒店。建筑尺度克制，无感智能退居幕后。杭州 · 西溪。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231A1B1D'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='3'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Cpath d='M23 14v36M41 14v36'/%3E%3C/g%3E%3Cpath d='M23 36.5h18' stroke='%23C2B29C' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --limestone:#F4F2ED; --graphite:#1A1B1D; --bronze:#9A846A; --bronze-l:#C2B29C;
   --mineral:#5A665E; --muted:#71717A; --line:#E5E5E5; --white:#FFFFFF; --night:#141517; --line-d:#2E3035;
-  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",serif;
-  --sans:"Inter","Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
   --content-max:1200px;
   --gutter:clamp(88px,9.5vw,176px);
 }
@@ -351,6 +348,11 @@ footer{background:var(--graphite);color:#fff;padding:110px 0 44px}
 .done h3{margin-bottom:14px}
 .done p{color:var(--muted);font-size:14px;line-height:1.9}
 .done .code{font-size:28px;letter-spacing:.3em;margin:32px 0;font-variant-numeric:tabular-nums}
+.info-doc{padding-top:6px}
+.info-doc .info-item{padding:20px 0;border-bottom:1px solid var(--line)}
+.info-doc .info-item h5{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.04em;margin-bottom:8px;color:var(--graphite)}
+.info-doc .info-item p{font-size:14px;line-height:1.85;color:#4a4b4f}
+.info-doc .btn{margin-top:32px}
 
 /* toast */
 .toast{position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);background:var(--graphite);color:#fff;padding:14px 26px;font-size:13px;letter-spacing:.08em;opacity:0;transition:.4s;z-index:120;pointer-events:none}
@@ -698,7 +700,7 @@ footer{background:var(--graphite);color:#fff;padding:110px 0 44px}
         <p data-i18n-html="ft_tagline">以度为尺 · 居于光影之间<br>Measured Calm · Intelligent Modern Boutique Hotel</p>
       </div>
       <div class="f-col"><h6>EXPLORE</h6><a href="#spaces" data-i18n="nav_spaces">空间</a><a href="#rooms" data-i18n="nav_rooms">客房</a><a href="#dining" data-i18n="nav_dining">餐饮</a><a href="#control" data-i18n="ft_ctl">度数智控</a></div>
-      <div class="f-col"><h6>SERVICE</h6><a href="#club">GRAD CLUB</a><a href="#" data-book data-i18n="ft_book">在线预订</a><a href="#" data-i18n="ft_inv">发票服务</a><a href="#" data-i18n="ft_faq">常见问题</a></div>
+      <div class="f-col"><h6>SERVICE</h6><a href="#club">GRAD CLUB</a><a href="#" data-book data-i18n="ft_book">在线预订</a><a href="#info" data-info="inv" data-i18n="ft_inv">发票服务</a><a href="#info" data-info="faq" data-i18n="ft_faq">常见问题</a></div>
       <div class="news">
         <h6 data-i18n="ft_news_t">季刊《度》· QUARTERLY</h6>
         <p data-i18n="ft_news_d">每季一期城市光影与居停美学别册，订阅电子版。</p>
@@ -707,7 +709,7 @@ footer{background:var(--graphite);color:#fff;padding:110px 0 44px}
     </div>
     <div class="f-bottom">
       <span>© 2026 GRAD HOTEL. ALL RIGHTS RESERVED.</span>
-      <div><a href="#" data-i18n="ft_priv">隐私政策</a><a href="#" data-i18n="ft_terms">使用条款</a><span>WWW.GRADHOTEL.COM</span></div>
+      <div><a href="#info" data-info="priv" data-i18n="ft_priv">隐私政策</a><a href="#info" data-info="terms" data-i18n="ft_terms">使用条款</a><span>WWW.GRADHOTEL.COM</span></div>
     </div>
   </div>
 </footer>
@@ -891,7 +893,7 @@ const SCENES = [
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const toast = msg => { const el=$('#toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('show'),2600); };
 const fmtD = d => `${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
-const iso = d => d.toISOString().slice(0,10);
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const imgTag = (src,alt) => `<img src="${src}" alt="${alt}" onerror="this.remove()">`;
 const fmtGuests = () => lang === 'en'
   ? `${G.a} ${G.a>1?'Adults':'Adult'}${G.c?` · ${G.c} ${G.c>1?'Children':'Child'}`:''} · ${G.r} ${G.r>1?'Rooms':'Room'}`
@@ -979,7 +981,99 @@ $('#plus').onclick=()=>nudge(1); $('#minus').onclick=()=>nudge(-1);
 
 /* ---------- Booking & Dining Drawer ---------- */
 const modal=$('#modal');
-let sel=0, modalMode=null, lastConfirm=null;
+let sel=0, modalMode=null, lastConfirm=null, curInfoKey=null;
+const INFO_DOCS = {
+  inv: {
+    eyebrow: { zh:'Service · Invoicing', en:'Service · Invoicing' },
+    title: { zh:'电子发票服务', en:'Electronic Invoicing' },
+    sub: { zh:'离店免排队，支持增值税普通发票与专用发票开具。', en:'Queue-free checkout with VAT regular and special invoices issued digitally.' },
+    items: {
+      zh: [
+        ['一键在线开票', '离店前于「度间」小程序或礼宾台填写开票抬头与税号，电子发票将于离店当日自动发送至预留邮箱。'],
+        ['支持类型', '个人与企业增值税普通发票（PDF / OFD）、企业增值税专用发票（纸质寄送或电子专票）。'],
+        ['补开与修改', '如需补开近 90 天内发票或修正抬头信息，请发送订单编号至 stay@gradhotel.com 或致电 +86 571 8804 0804。']
+      ],
+      en: [
+        ['One-Tap Digital Issuance', 'Submit your billing title and tax ID via the GRAD mini-program or concierge prior to departure; your e-invoice arrives by email on check-out day.'],
+        ['Invoice Types', 'Personal & corporate VAT regular e-invoices (PDF / OFD) and corporate VAT special invoices (electronic or couriered).'],
+        ['Re-issue & Corrections', 'For invoices within the past 90 days or billing edits, email your booking code to stay@gradhotel.com or call +86 571 8804 0804.']
+      ]
+    }
+  },
+  faq: {
+    eyebrow: { zh:'Service · FAQ', en:'Service · FAQ' },
+    title: { zh:'常见问题', en:'Frequently Asked Questions' },
+    sub: { zh:'关于入住流程、无感门禁、餐饮与交通的常见解答。', en:'Helpful guidance on arrival, NFC access, dining, and transit.' },
+    items: {
+      zh: [
+        ['如何办理 30 秒无感入住？', '官网或小程序直订后，系统将于入住当日 12:00 推送加密 NFC 电子房卡，抵店后无需前台排队即可直通电梯与客房。'],
+        ['入住与退房时间？', '标准入住时间为 14:00 后，退房时间为 12:00 前。铜级会员可享延迟退房至 14:00，度级会员可享至 16:00（视房态）。'],
+        ['是否提供取消与变更？', '官网直订订单在入住前 24 小时可免费取消或更改日期；如有特殊行程调整，欢迎随时联系礼宾团队。'],
+        ['早餐与东方茶席开放时间？', '「间」餐厅（2F）每日 07:00—10:30 供应晨间早餐，14:00—18:00 提供东方茶席预约体验。']
+      ],
+      en: [
+        ['How does 30-second silent check-in work?', 'After booking directly online, your encrypted NFC mobile key arrives at 12:00 on check-in day — proceed directly to the lift without queueing.'],
+        ['Check-in & check-out hours?', 'Standard check-in is from 14:00 and check-out before 12:00. Bronze members enjoy late check-out until 14:00; Grad members until 16:00 (subject to availability).'],
+        ['Cancellation policy?', 'Direct bookings may be cancelled or modified free of charge up to 24 hours prior to check-in.'],
+        ['Breakfast & tea lounge hours?', 'JIAN Restaurant (2F) serves breakfast daily from 07:00 to 10:30 and Eastern Tea Rituals by reservation from 14:00 to 18:00.']
+      ]
+    }
+  },
+  priv: {
+    eyebrow: { zh:'Legal · Privacy Policy', en:'Legal · Privacy Policy' },
+    title: { zh:'隐私政策', en:'Privacy Policy' },
+    sub: { zh:'本站点为度间 GRAD HOTEL 品牌展示与交互演示页面。', en:'This website is a brand showcase and interactive demo for GRAD HOTEL.' },
+    items: {
+      zh: [
+        ['数据本地存储', '当前静态演示站仅在您的浏览器 localStorage 中保存语言偏好（CN / EN），不会向任何外部服务器上报个人信息。'],
+        ['表单说明', '客房预订、餐位预约与季刊订阅表单仅在前端进行校验与确认号演示，不会真正收集或传输姓名、手机号与邮箱。'],
+        ['联系方式', '如对品牌隐私规范有任何疑问，请通过 stay@gradhotel.com 与我们联系。']
+      ],
+      en: [
+        ['Local Storage Only', 'This static showcase stores only your language preference (CN / EN) in browser localStorage and sends no personal data to external servers.'],
+        ['Demo Forms', 'Room booking, dining reservation, and newsletter forms validate and generate sample confirmation codes strictly client-side.'],
+        ['Contact', 'For privacy inquiries regarding the brand concept, reach out to stay@gradhotel.com.']
+      ]
+    }
+  },
+  terms: {
+    eyebrow: { zh:'Legal · Terms of Use', en:'Legal · Terms of Use' },
+    title: { zh:'使用条款', en:'Terms of Use' },
+    sub: { zh:'访问或浏览本网站即代表您了解以下演示说明与版权声明。', en:'By browsing this site, you acknowledge the demo notice and copyright terms below.' },
+    items: {
+      zh: [
+        ['演示数据说明', '页面展示的地址、电话、房价、会员折扣与预订确认码均为品牌视觉规范演示内容，不构成实际要约或交易凭证。'],
+        ['视觉资产版权', '度间 GRAD HOTEL 徽标比例规范、空间摄影与版式体系受 © 2026 GRAD HOTEL 版权保护，未经授权请勿用于商业用途。'],
+        ['服务变更', '我们保留随时更新本网站视觉规范、交互功能与内容说明的权利。']
+      ],
+      en: [
+        ['Illustrative Content', 'Addresses, phone numbers, room rates, membership discounts, and confirmation codes shown here are illustrative concept data and do not constitute a binding offer.'],
+        ['Copyright Notice', 'The GRAD HOTEL emblem grid, photography, and layout system are © 2026 GRAD HOTEL. All rights reserved.'],
+        ['Updates', 'We reserve the right to revise visual standards, interactive features, and copy on this showcase at any time.']
+      ]
+    }
+  }
+};
+function openInfo(key){
+  if(!INFO_DOCS[key]) return;
+  curInfoKey = key;
+  modalMode = 'info';
+  renderInfo(key);
+  openModal();
+}
+function renderInfo(key){
+  const doc = INFO_DOCS[key];
+  if(!doc) return;
+  const en = lang === 'en';
+  $('#drawerEyebrow').textContent = doc.eyebrow[lang];
+  $('#drawerBody').innerHTML = `<div class="info-doc fade">
+    <h3>${doc.title[lang]}</h3>
+    <div class="sum">${doc.sub[lang]}</div>
+    ${doc.items[lang].map(([h,p])=>`<div class="info-item"><h5>${h}</h5><p>${p}</p></div>`).join('')}
+    <button class="btn btn-line" data-close>${en?'Done':'完成'}</button>
+  </div>`;
+  $$('#drawerBody [data-close]').forEach(b=>b.onclick=closeBooking);
+}
 const formDraft = { name:'', tel:'', code:'' };
 const MEALS = [
   { name:{zh:'晨间早餐', en:'Morning Breakfast'}, range:'07:00 — 10:30', slots:['07:00','07:30','08:00','08:30','09:00','09:30','10:00'] },
@@ -1201,6 +1295,10 @@ function applyLang(next){
   const mw = $('#mapWetland'), mr = $('#mapRiver');
   if (mw) mw.textContent = t('map_wetland');
   if (mr) mr.textContent = t('map_river');
+  const logoEl = $('header .logo'), minusEl = $('#minus'), plusEl = $('#plus');
+  if (logoEl) logoEl.setAttribute('aria-label', lang==='en' ? 'GRAD HOTEL Home' : '度间 GRAD HOTEL 首页');
+  if (minusEl) minusEl.setAttribute('aria-label', lang==='en' ? 'Decrease' : '降低');
+  if (plusEl) plusEl.setAttribute('aria-label', lang==='en' ? 'Increase' : '升高');
   syncHeroBar();
   renderTabs();
   renderRoom();
@@ -1212,6 +1310,7 @@ function applyLang(next){
     else if (modalMode === 'dining') renderDining();
     else if (modalMode === 'room-done' && lastConfirm) renderRoomConfirm(lastConfirm);
     else if (modalMode === 'dining-done' && lastConfirm) renderDiningConfirm(lastConfirm);
+    else if (modalMode === 'info' && curInfoKey) renderInfo(curInfoKey);
   }
 }
 
@@ -1223,6 +1322,8 @@ document.addEventListener('click', e=>{
   if(db){ e.preventDefault(); openDining(); return; }
   const dm=e.target.closest('[data-meal]');
   if(dm){ e.preventDefault(); openDining(+dm.dataset.meal); return; }
+  const inf=e.target.closest('[data-info]');
+  if(inf){ e.preventDefault(); openInfo(inf.dataset.info); return; }
   const jc=e.target.closest('#joinClubBtn');
   if(jc){ toast(t('toast_club')); return; }
   const ts=e.target.closest('[data-toast]');
