@@ -1,5 +1,7 @@
 # 度间 GRAD HOTEL · Official Desktop Website
 
+**在线访问 / Live Site:** https://fan999-99.github.io/pinpai-dujian/
+
 以度为尺，居于光影之间 · *Measured Calm — Intelligent Modern Boutique Hotel*
 
 度间 **GRAD HOTEL** 品牌官网桌面端静态网站（中英双语 CN / EN），依据《品牌视觉识别手册（40P）》与《品牌策略与视觉提案（40P）》设计构建。
